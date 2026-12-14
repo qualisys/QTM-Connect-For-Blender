@@ -1,0 +1,2420 @@
+<QTM_Parameters_Ver_1.25>
+    <Skeletons>
+        <Skeleton Name="Jo">
+            <Scale>1.000000</Scale>
+            <Segments>
+                <Segment Name="Hips" ID="1">
+                    <Transform>
+                        <Position X="0.000000" Y="0.000000" Z="900.794709"/>
+                        <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                    </Transform>
+                    <DefaultTransform>
+                        <Position X="0.000000" Y="0.000000" Z="900.794709"/>
+                        <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                    </DefaultTransform>
+                    <DegreesOfFreedom>
+                        <RotationX/>
+                        <RotationY/>
+                        <RotationZ/>
+                        <TranslationX/>
+                        <TranslationY/>
+                        <TranslationZ/>
+                    </DegreesOfFreedom>
+                    <Endpoint/>
+                    <Markers>
+                        <Marker Name="WaistRFront">
+                            <Position X="127.161485" Y="186.477361" Z="23.723744"/>
+                            <Weight>1.000000</Weight>
+                        </Marker>
+                        <Marker Name="WaistLBack">
+                            <Position X="-35.635876" Y="-19.719469" Z="87.375052"/>
+                            <Weight>1.000000</Weight>
+                        </Marker>
+                        <Marker Name="WaistLFront">
+                            <Position X="-127.161485" Y="202.057704" Z="38.261927"/>
+                            <Weight>1.000000</Weight>
+                        </Marker>
+                        <Marker Name="WaistRBack">
+                            <Position X="35.635876" Y="-22.594007" Z="81.878849"/>
+                            <Weight>1.000000</Weight>
+                        </Marker>
+                    </Markers>
+                    <RigidBodies/>
+                    <Segment Name="Spine" ID="2">
+                        <Transform>
+                            <Position X="0.018400" Y="-1.888017" Z="127.339643"/>
+                            <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                        </Transform>
+                        <DefaultTransform>
+                            <Position X="0.018400" Y="-1.888017" Z="127.339643"/>
+                            <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                        </DefaultTransform>
+                        <DegreesOfFreedom>
+                            <RotationX>
+                                <Constraint LowerBound="-2.094395" UpperBound="2.094395"/>
+                            </RotationX>
+                            <RotationY>
+                                <Constraint LowerBound="-2.094395" UpperBound="2.094395"/>
+                            </RotationY>
+                            <RotationZ>
+                                <Constraint LowerBound="-2.094395" UpperBound="2.094395"/>
+                            </RotationZ>
+                        </DegreesOfFreedom>
+                        <Endpoint/>
+                        <Markers>
+                            <Marker Name="WaistRBack">
+                                <Position X="35.637232" Y="-20.671969" Z="-45.460794"/>
+                                <Weight>1.000000</Weight>
+                            </Marker>
+                            <Marker Name="WaistLBack">
+                                <Position X="-35.637232" Y="-17.865490" Z="-39.964591"/>
+                                <Weight>1.000000</Weight>
+                            </Marker>
+                            <Marker Name="BackL">
+                                <Position X="-74.898650" Y="2.184049" Z="102.116206"/>
+                                <Weight>1.000000</Weight>
+                            </Marker>
+                            <Marker Name="BackR">
+                                <Position X="77.527039" Y="1.379780" Z="99.551851"/>
+                                <Weight>1.000000</Weight>
+                            </Marker>
+                        </Markers>
+                        <RigidBodies/>
+                        <Segment Name="Spine1" ID="3">
+                            <Transform>
+                                <Position X="-0.000000" Y="9.634365" Z="106.781732"/>
+                                <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                            </Transform>
+                            <DefaultTransform>
+                                <Position X="-0.000000" Y="9.634365" Z="106.781732"/>
+                                <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                            </DefaultTransform>
+                            <DegreesOfFreedom>
+                                <RotationX>
+                                    <Constraint LowerBound="-2.094395" UpperBound="2.094395"/>
+                                </RotationX>
+                                <RotationY>
+                                    <Constraint LowerBound="-2.094395" UpperBound="2.094395"/>
+                                </RotationY>
+                                <RotationZ>
+                                    <Constraint LowerBound="-2.094395" UpperBound="2.094395"/>
+                                </RotationZ>
+                            </DegreesOfFreedom>
+                            <Endpoint/>
+                            <Markers>
+                                <Marker Name="Chest">
+                                    <Position X="0.000000" Y="169.362775" Z="196.382935"/>
+                                    <Weight>1.000000</Weight>
+                                </Marker>
+                                <Marker Name="BackL">
+                                    <Position X="-74.898650" Y="-7.450315" Z="-4.665526"/>
+                                    <Weight>1.000000</Weight>
+                                </Marker>
+                                <Marker Name="BackR">
+                                    <Position X="77.527039" Y="-8.254585" Z="-7.229881"/>
+                                    <Weight>1.000000</Weight>
+                                </Marker>
+                            </Markers>
+                            <RigidBodies/>
+                            <Segment Name="Spine2" ID="4">
+                                <Transform>
+                                    <Position X="0.000000" Y="14.451547" Z="138.816251"/>
+                                    <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                </Transform>
+                                <DefaultTransform>
+                                    <Position X="0.000000" Y="14.451547" Z="138.816251"/>
+                                    <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                </DefaultTransform>
+                                <DegreesOfFreedom>
+                                    <RotationX>
+                                        <Constraint LowerBound="-2.094395" UpperBound="2.094395"/>
+                                    </RotationX>
+                                    <RotationY>
+                                        <Constraint LowerBound="-2.094395" UpperBound="2.094395"/>
+                                    </RotationY>
+                                    <RotationZ>
+                                        <Constraint LowerBound="-2.094395" UpperBound="2.094395"/>
+                                    </RotationZ>
+                                </DegreesOfFreedom>
+                                <Endpoint/>
+                                <Markers>
+                                    <Marker Name="Chest">
+                                        <Position X="-0.000000" Y="154.911228" Z="57.566684"/>
+                                        <Weight>1.000000</Weight>
+                                    </Marker>
+                                    <Marker Name="SpineTop">
+                                        <Position X="-0.000000" Y="-43.354641" Z="138.816251"/>
+                                        <Weight>1.000000</Weight>
+                                    </Marker>
+                                </Markers>
+                                <RigidBodies/>
+                                <Segment Name="LeftShoulder" ID="5">
+                                    <Transform>
+                                        <Position X="-25.460030" Y="23.735880" Z="103.354616"/>
+                                        <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                    </Transform>
+                                    <DefaultTransform>
+                                        <Position X="-25.460030" Y="23.735880" Z="103.354616"/>
+                                        <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                    </DefaultTransform>
+                                    <DegreesOfFreedom>
+                                        <RotationX>
+                                            <Constraint LowerBound="-2.094395" UpperBound="2.094395"/>
+                                        </RotationX>
+                                        <RotationY>
+                                            <Constraint LowerBound="-1.570796" UpperBound="3.141593"/>
+                                        </RotationY>
+                                        <RotationZ>
+                                            <Constraint LowerBound="-2.094395" UpperBound="2.094395"/>
+                                        </RotationZ>
+                                    </DegreesOfFreedom>
+                                    <Endpoint/>
+                                    <Markers>
+                                        <Marker Name="LShoulderTop">
+                                            <Position X="-103.625863" Y="0.000000" Z="39.749892"/>
+                                            <Weight>1.000000</Weight>
+                                        </Marker>
+                                        <Marker Name="LShoulderBack">
+                                            <Position X="-92.003074" Y="-81.402735" Z="-41.280088"/>
+                                            <Weight>1.000000</Weight>
+                                        </Marker>
+                                    </Markers>
+                                    <RigidBodies/>
+                                    <Segment Name="LeftArm" ID="6">
+                                        <Transform>
+                                            <Position X="-129.432605" Y="0.000000" Z="-2.962801"/>
+                                            <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                        </Transform>
+                                        <DefaultTransform>
+                                            <Position X="-129.432605" Y="0.000000" Z="-2.962801"/>
+                                            <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                        </DefaultTransform>
+                                        <DegreesOfFreedom>
+                                            <RotationX>
+                                                <Constraint LowerBound="-3.141593" UpperBound="3.141593"/>
+                                            </RotationX>
+                                            <RotationY>
+                                                <Constraint LowerBound="-3.665191" UpperBound="3.665191"/>
+                                            </RotationY>
+                                            <RotationZ>
+                                                <Constraint LowerBound="-3.141593" UpperBound="3.141593"/>
+                                            </RotationZ>
+                                        </DegreesOfFreedom>
+                                        <Endpoint/>
+                                        <Markers>
+                                            <Marker Name="LElbowOut">
+                                                <Position X="-261.943671" Y="-38.741605" Z="28.240235"/>
+                                                <Weight>1.000000</Weight>
+                                            </Marker>
+                                            <Marker Name="LArm">
+                                                <Position X="-147.737371" Y="-43.016804" Z="11.852766"/>
+                                                <Weight>1.000000</Weight>
+                                            </Marker>
+                                        </Markers>
+                                        <RigidBodies/>
+                                        <Segment Name="LeftForeArm" ID="7">
+                                            <Transform>
+                                                <Position X="-261.943671" Y="0.000000" Z="-0.000000"/>
+                                                <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                            </Transform>
+                                            <DefaultTransform>
+                                                <Position X="-261.943671" Y="0.000000" Z="-0.000000"/>
+                                                <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                            </DefaultTransform>
+                                            <DegreesOfFreedom>
+                                                <RotationX>
+                                                    <Constraint LowerBound="-1.570796" UpperBound="4.188790"/>
+                                                </RotationX>
+                                                <RotationY>
+                                                    <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                                </RotationY>
+                                                <RotationZ>
+                                                    <Constraint LowerBound="-4.188790" UpperBound="1.570796"/>
+                                                </RotationZ>
+                                            </DegreesOfFreedom>
+                                            <Endpoint/>
+                                            <Markers>
+                                                <Marker Name="LElbowOut">
+                                                    <Position X="0.000000" Y="-38.741605" Z="28.240235"/>
+                                                    <Weight>1.000000</Weight>
+                                                </Marker>
+                                                <Marker Name="LWristOut">
+                                                    <Position X="-210.911992" Y="-41.468429" Z="0.000000"/>
+                                                    <Weight>1.000000</Weight>
+                                                </Marker>
+                                                <Marker Name="LWristIn">
+                                                    <Position X="-206.263767" Y="41.468429" Z="-0.000000"/>
+                                                    <Weight>1.000000</Weight>
+                                                </Marker>
+                                            </Markers>
+                                            <RigidBodies/>
+                                            <Segment Name="LeftHand" ID="8">
+                                                <Transform>
+                                                    <Position X="-208.587879" Y="0.000000" Z="0.000000"/>
+                                                    <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                                </Transform>
+                                                <DefaultTransform>
+                                                    <Position X="-208.587879" Y="0.000000" Z="0.000000"/>
+                                                    <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                                </DefaultTransform>
+                                                <DegreesOfFreedom>
+                                                    <RotationX>
+                                                        <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                                    </RotationX>
+                                                    <RotationY>
+                                                        <Constraint LowerBound="-2.617994" UpperBound="2.617994"/>
+                                                    </RotationY>
+                                                    <RotationZ>
+                                                        <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                                    </RotationZ>
+                                                </DegreesOfFreedom>
+                                                <Endpoint X="-86.654538" Y="16.318401" Z="0.000000"/>
+                                                <Markers>
+                                                    <Marker Name="LWristOut">
+                                                        <Position X="-7.686306" Y="-40.816086" Z="0.000000"/>
+                                                        <Weight>1.000000</Weight>
+                                                    </Marker>
+                                                    <Marker Name="LWristIn">
+                                                        <Position X="7.686306" Y="40.816086" Z="0.000000"/>
+                                                        <Weight>1.000000</Weight>
+                                                    </Marker>
+                                                    <Marker Name="LHandOut">
+                                                        <Position X="-95.863963" Y="-40.816086" Z="0.000000"/>
+                                                        <Weight>1.000000</Weight>
+                                                    </Marker>
+                                                    <Marker Name="LeftHandExtra">
+                                                        <Position X="-57.493272" Y="2.680951" Z="49.435314"/>
+                                                        <Weight>1.000000</Weight>
+                                                    </Marker>
+                                                </Markers>
+                                                <RigidBodies/>
+                                            </Segment>
+                                        </Segment>
+                                    </Segment>
+                                </Segment>
+                                <Segment Name="RightShoulder" ID="9">
+                                    <Transform>
+                                        <Position X="26.136639" Y="23.434798" Z="102.473135"/>
+                                        <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                    </Transform>
+                                    <DefaultTransform>
+                                        <Position X="26.136639" Y="23.434798" Z="102.473135"/>
+                                        <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                    </DefaultTransform>
+                                    <DegreesOfFreedom>
+                                        <RotationX>
+                                            <Constraint LowerBound="-2.094395" UpperBound="2.094395"/>
+                                        </RotationX>
+                                        <RotationY>
+                                            <Constraint LowerBound="-3.141593" UpperBound="1.570796"/>
+                                        </RotationY>
+                                        <RotationZ>
+                                            <Constraint LowerBound="-2.094395" UpperBound="2.094395"/>
+                                        </RotationZ>
+                                    </DegreesOfFreedom>
+                                    <Endpoint/>
+                                    <Markers>
+                                        <Marker Name="RShoulderTop">
+                                            <Position X="102.768449" Y="0.000000" Z="45.675493"/>
+                                            <Weight>1.000000</Weight>
+                                        </Marker>
+                                        <Marker Name="RShoulderBack">
+                                            <Position X="103.258959" Y="-86.623730" Z="-50.349548"/>
+                                            <Weight>1.000000</Weight>
+                                        </Marker>
+                                    </Markers>
+                                    <RigidBodies/>
+                                    <Segment Name="RightArm" ID="10">
+                                        <Transform>
+                                            <Position X="128.575192" Y="0.000000" Z="2.962801"/>
+                                            <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                        </Transform>
+                                        <DefaultTransform>
+                                            <Position X="128.575192" Y="0.000000" Z="2.962801"/>
+                                            <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                        </DefaultTransform>
+                                        <DegreesOfFreedom>
+                                            <RotationX>
+                                                <Constraint LowerBound="-3.141593" UpperBound="3.141593"/>
+                                            </RotationX>
+                                            <RotationY>
+                                                <Constraint LowerBound="-3.665191" UpperBound="3.665191"/>
+                                            </RotationY>
+                                            <RotationZ>
+                                                <Constraint LowerBound="-3.141593" UpperBound="3.141593"/>
+                                            </RotationZ>
+                                        </DegreesOfFreedom>
+                                        <Endpoint/>
+                                        <Markers>
+                                            <Marker Name="RElbowOut">
+                                                <Position X="258.035624" Y="-9.557252" Z="36.799806"/>
+                                                <Weight>1.000000</Weight>
+                                            </Marker>
+                                            <Marker Name="RArm">
+                                                <Position X="125.984253" Y="-45.541441" Z="12.957891"/>
+                                                <Weight>1.000000</Weight>
+                                            </Marker>
+                                        </Markers>
+                                        <RigidBodies/>
+                                        <Segment Name="RightForeArm" ID="11">
+                                            <Transform>
+                                                <Position X="258.035624" Y="-0.000000" Z="0.000000"/>
+                                                <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                            </Transform>
+                                            <DefaultTransform>
+                                                <Position X="258.035624" Y="-0.000000" Z="0.000000"/>
+                                                <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                            </DefaultTransform>
+                                            <DegreesOfFreedom>
+                                                <RotationX>
+                                                    <Constraint LowerBound="-1.570796" UpperBound="4.188790"/>
+                                                </RotationX>
+                                                <RotationY>
+                                                    <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                                </RotationY>
+                                                <RotationZ>
+                                                    <Constraint LowerBound="-1.570796" UpperBound="4.188790"/>
+                                                </RotationZ>
+                                            </DegreesOfFreedom>
+                                            <Endpoint/>
+                                            <Markers>
+                                                <Marker Name="RElbowOut">
+                                                    <Position X="0.000000" Y="-9.557252" Z="36.799806"/>
+                                                    <Weight>1.000000</Weight>
+                                                </Marker>
+                                                <Marker Name="RWristOut">
+                                                    <Position X="215.546960" Y="-40.373842" Z="0.000000"/>
+                                                    <Weight>1.000000</Weight>
+                                                </Marker>
+                                                <Marker Name="RWristIn">
+                                                    <Position X="220.687721" Y="40.373842" Z="0.000000"/>
+                                                    <Weight>1.000000</Weight>
+                                                </Marker>
+                                            </Markers>
+                                            <RigidBodies/>
+                                            <Segment Name="RightHand" ID="12">
+                                                <Transform>
+                                                    <Position X="218.117341" Y="0.000000" Z="0.000000"/>
+                                                    <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                                </Transform>
+                                                <DefaultTransform>
+                                                    <Position X="218.117341" Y="0.000000" Z="0.000000"/>
+                                                    <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                                </DefaultTransform>
+                                                <DegreesOfFreedom>
+                                                    <RotationX>
+                                                        <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                                    </RotationX>
+                                                    <RotationY>
+                                                        <Constraint LowerBound="-2.617994" UpperBound="2.617994"/>
+                                                    </RotationY>
+                                                    <RotationZ>
+                                                        <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                                    </RotationZ>
+                                                </DegreesOfFreedom>
+                                                <Endpoint X="78.045881" Y="1.736384" Z="0.000000"/>
+                                                <Markers>
+                                                    <Marker Name="RWristOut">
+                                                        <Position X="0.899843" Y="-40.445572" Z="-0.000000"/>
+                                                        <Weight>1.000000</Weight>
+                                                    </Marker>
+                                                    <Marker Name="RHandOut">
+                                                        <Position X="78.965037" Y="-40.445572" Z="0.000000"/>
+                                                        <Weight>1.000000</Weight>
+                                                    </Marker>
+                                                    <Marker Name="RWristIn">
+                                                        <Position X="-0.899843" Y="40.445572" Z="0.000000"/>
+                                                        <Weight>1.000000</Weight>
+                                                    </Marker>
+                                                    <Marker Name="RightHandExtra">
+                                                        <Position X="56.774573" Y="-4.791759" Z="55.900904"/>
+                                                        <Weight>1.000000</Weight>
+                                                    </Marker>
+                                                </Markers>
+                                                <RigidBodies/>
+                                            </Segment>
+                                        </Segment>
+                                    </Segment>
+                                </Segment>
+                                <Segment Name="Neck" ID="13">
+                                    <Transform>
+                                        <Position X="-0.000000" Y="14.451547" Z="138.816251"/>
+                                        <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                    </Transform>
+                                    <DefaultTransform>
+                                        <Position X="-0.000000" Y="14.451547" Z="138.816251"/>
+                                        <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                    </DefaultTransform>
+                                    <DegreesOfFreedom>
+                                        <RotationX>
+                                            <Constraint LowerBound="-2.617994" UpperBound="2.617994"/>
+                                        </RotationX>
+                                        <RotationY>
+                                            <Constraint LowerBound="-2.617994" UpperBound="2.617994"/>
+                                        </RotationY>
+                                        <RotationZ>
+                                            <Constraint LowerBound="-2.617994" UpperBound="2.617994"/>
+                                        </RotationZ>
+                                    </DegreesOfFreedom>
+                                    <Endpoint/>
+                                    <Markers>
+                                        <Marker Name="SpineTop">
+                                            <Position X="-0.000000" Y="-57.806188" Z="0.000000"/>
+                                            <Weight>1.000000</Weight>
+                                        </Marker>
+                                        <Marker Name="HeadR">
+                                            <Position X="102.782185" Y="-8.448050" Z="157.972464"/>
+                                            <Weight>1.000000</Weight>
+                                        </Marker>
+                                        <Marker Name="HeadL">
+                                            <Position X="-74.526840" Y="18.743968" Z="184.795243"/>
+                                            <Weight>1.000000</Weight>
+                                        </Marker>
+                                    </Markers>
+                                    <RigidBodies/>
+                                    <Segment Name="Head" ID="14">
+                                        <Transform>
+                                            <Position X="10.485777" Y="13.537450" Z="90.019736"/>
+                                            <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                        </Transform>
+                                        <DefaultTransform>
+                                            <Position X="10.485777" Y="13.537450" Z="90.019736"/>
+                                            <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                        </DefaultTransform>
+                                        <DegreesOfFreedom>
+                                            <RotationX>
+                                                <Constraint LowerBound="-2.617994" UpperBound="2.617994"/>
+                                            </RotationX>
+                                            <RotationY>
+                                                <Constraint LowerBound="-2.617994" UpperBound="2.617994"/>
+                                            </RotationY>
+                                            <RotationZ>
+                                                <Constraint LowerBound="-2.617994" UpperBound="2.617994"/>
+                                            </RotationZ>
+                                        </DegreesOfFreedom>
+                                        <Endpoint X="0.000000" Y="0.000000" Z="169.034016"/>
+                                        <Markers>
+                                            <Marker Name="HeadFront">
+                                                <Position X="-0.175763" Y="72.961927" Z="159.479244"/>
+                                                <Weight>1.000000</Weight>
+                                            </Marker>
+                                            <Marker Name="HeadTop">
+                                                <Position X="0.000000" Y="-61.918497" Z="157.285086"/>
+                                                <Weight>1.000000</Weight>
+                                            </Marker>
+                                            <Marker Name="HeadR">
+                                                <Position X="86.477113" Y="-8.538316" Z="77.899734"/>
+                                                <Weight>1.000000</Weight>
+                                            </Marker>
+                                            <Marker Name="HeadL">
+                                                <Position X="-94.391729" Y="2.651042" Z="85.555964"/>
+                                                <Weight>1.000000</Weight>
+                                            </Marker>
+                                        </Markers>
+                                        <RigidBodies/>
+                                    </Segment>
+                                </Segment>
+                            </Segment>
+                        </Segment>
+                    </Segment>
+                    <Segment Name="LeftUpLeg" ID="15">
+                        <Transform>
+                            <Position X="-102.085673" Y="55.407517" Z="-30.219431"/>
+                            <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                        </Transform>
+                        <DefaultTransform>
+                            <Position X="-102.085673" Y="55.407517" Z="-30.219431"/>
+                            <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                        </DefaultTransform>
+                        <DegreesOfFreedom>
+                            <RotationX>
+                                <Constraint LowerBound="-1.570796" UpperBound="3.665191"/>
+                            </RotationX>
+                            <RotationY>
+                                <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                            </RotationY>
+                            <RotationZ>
+                                <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                            </RotationZ>
+                        </DegreesOfFreedom>
+                        <Endpoint/>
+                        <Markers>
+                            <Marker Name="LThigh">
+                                <Position X="0.340114" Y="101.224002" Z="-273.051387"/>
+                                <Weight>1.000000</Weight>
+                            </Marker>
+                            <Marker Name="LKneeOut">
+                                <Position X="-60.309084" Y="-2.438165" Z="-389.231062"/>
+                                <Weight>1.000000</Weight>
+                            </Marker>
+                        </Markers>
+                        <RigidBodies/>
+                        <Segment Name="LeftLeg" ID="16">
+                            <Transform>
+                                <Position X="-0.000000" Y="-3.395944" Z="-389.136625"/>
+                                <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                            </Transform>
+                            <DefaultTransform>
+                                <Position X="-0.000000" Y="-3.395944" Z="-389.136625"/>
+                                <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                            </DefaultTransform>
+                            <DegreesOfFreedom>
+                                <RotationX>
+                                    <Constraint LowerBound="-3.665191" UpperBound="1.570796"/>
+                                </RotationX>
+                                <RotationY>
+                                    <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                </RotationY>
+                                <RotationZ>
+                                    <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                </RotationZ>
+                            </DegreesOfFreedom>
+                            <Endpoint/>
+                            <Markers>
+                                <Marker Name="LKneeOut">
+                                    <Position X="-60.301946" Y="0.245799" Z="-1.314074"/>
+                                    <Weight>1.000000</Weight>
+                                </Marker>
+                                <Marker Name="LShin">
+                                    <Position X="-0.798161" Y="30.266212" Z="-176.763302"/>
+                                    <Weight>1.000000</Weight>
+                                </Marker>
+                                <Marker Name="LAnkleOut">
+                                    <Position X="-48.705677" Y="-21.844634" Z="-402.651092"/>
+                                    <Weight>1.000000</Weight>
+                                </Marker>
+                            </Markers>
+                            <RigidBodies/>
+                            <Segment Name="LeftFoot" ID="17">
+                                <Transform>
+                                    <Position X="0.000000" Y="-22.096859" Z="-421.633182"/>
+                                    <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                </Transform>
+                                <DefaultTransform>
+                                    <Position X="0.000000" Y="-22.096859" Z="-421.633182"/>
+                                    <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                </DefaultTransform>
+                                <DegreesOfFreedom>
+                                    <RotationX>
+                                        <Constraint LowerBound="-2.617994" UpperBound="2.617994"/>
+                                    </RotationX>
+                                    <RotationY>
+                                        <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                    </RotationY>
+                                    <RotationZ>
+                                        <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                    </RotationZ>
+                                </DegreesOfFreedom>
+                                <Endpoint/>
+                                <Markers>
+                                    <Marker Name="LHeelBack">
+                                        <Position X="-3.328387" Y="-63.549727" Z="-17.591811"/>
+                                        <Weight>1.000000</Weight>
+                                    </Marker>
+                                    <Marker Name="LForefootIn">
+                                        <Position X="47.115637" Y="128.593630" Z="-37.372066"/>
+                                        <Weight>1.000000</Weight>
+                                    </Marker>
+                                    <Marker Name="LForefootOut">
+                                        <Position X="-53.772412" Y="138.880662" Z="-38.635914"/>
+                                        <Weight>1.000000</Weight>
+                                    </Marker>
+                                </Markers>
+                                <RigidBodies/>
+                                <Segment Name="LeftToeBase" ID="18">
+                                    <Transform>
+                                        <Position X="-0.000000" Y="95.371053" Z="-60.316763"/>
+                                        <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                    </Transform>
+                                    <DefaultTransform>
+                                        <Position X="-0.000000" Y="95.371053" Z="-60.316763"/>
+                                        <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                    </DefaultTransform>
+                                    <DegreesOfFreedom>
+                                        <RotationX>
+                                            <Constraint LowerBound="-3.141593" UpperBound="3.141593"/>
+                                        </RotationX>
+                                        <RotationY>
+                                            <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                        </RotationY>
+                                        <RotationZ>
+                                            <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                        </RotationZ>
+                                    </DegreesOfFreedom>
+                                    <Endpoint X="0.000000" Y="89.081156" Z="0.000000"/>
+                                    <Markers>
+                                        <Marker Name="LForefootIn">
+                                            <Position X="47.115637" Y="33.222577" Z="22.944697"/>
+                                            <Weight>1.000000</Weight>
+                                        </Marker>
+                                        <Marker Name="LToeTip">
+                                            <Position X="0.665265" Y="80.694269" Z="37.728566"/>
+                                            <Weight>1.000000</Weight>
+                                        </Marker>
+                                        <Marker Name="LForefootOut">
+                                            <Position X="-53.772412" Y="43.509609" Z="21.680849"/>
+                                            <Weight>1.000000</Weight>
+                                        </Marker>
+                                    </Markers>
+                                    <RigidBodies/>
+                                </Segment>
+                            </Segment>
+                        </Segment>
+                    </Segment>
+                    <Segment Name="RightUpLeg" ID="19">
+                        <Transform>
+                            <Position X="102.085673" Y="55.407517" Z="-30.219431"/>
+                            <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                        </Transform>
+                        <DefaultTransform>
+                            <Position X="102.085673" Y="55.407517" Z="-30.219431"/>
+                            <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                        </DefaultTransform>
+                        <DegreesOfFreedom>
+                            <RotationX>
+                                <Constraint LowerBound="-1.570796" UpperBound="3.665191"/>
+                            </RotationX>
+                            <RotationY>
+                                <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                            </RotationY>
+                            <RotationZ>
+                                <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                            </RotationZ>
+                        </DegreesOfFreedom>
+                        <Endpoint/>
+                        <Markers>
+                            <Marker Name="RThigh">
+                                <Position X="-8.716643" Y="82.383671" Z="-305.141239"/>
+                                <Weight>1.000000</Weight>
+                            </Marker>
+                            <Marker Name="RKneeOut">
+                                <Position X="60.223576" Y="-1.758839" Z="-385.640982"/>
+                                <Weight>1.000000</Weight>
+                            </Marker>
+                        </Markers>
+                        <RigidBodies/>
+                        <Segment Name="RightLeg" ID="20">
+                            <Transform>
+                                <Position X="0.000000" Y="-3.380134" Z="-387.324988"/>
+                                <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                            </Transform>
+                            <DefaultTransform>
+                                <Position X="0.000000" Y="-3.380134" Z="-387.324988"/>
+                                <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                            </DefaultTransform>
+                            <DegreesOfFreedom>
+                                <RotationX>
+                                    <Constraint LowerBound="-3.665191" UpperBound="1.570796"/>
+                                </RotationX>
+                                <RotationY>
+                                    <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                </RotationY>
+                                <RotationZ>
+                                    <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                </RotationZ>
+                            </DegreesOfFreedom>
+                            <Endpoint/>
+                            <Markers>
+                                <Marker Name="RKneeOut">
+                                    <Position X="60.252423" Y="-0.176852" Z="-1.399191"/>
+                                    <Weight>1.000000</Weight>
+                                </Marker>
+                                <Marker Name="RShin">
+                                    <Position X="21.707169" Y="31.963833" Z="-197.467638"/>
+                                    <Weight>1.000000</Weight>
+                                </Marker>
+                                <Marker Name="RAnkleOut">
+                                    <Position X="48.666166" Y="-23.899705" Z="-402.323717"/>
+                                    <Weight>1.000000</Weight>
+                                </Marker>
+                            </Markers>
+                            <RigidBodies/>
+                            <Segment Name="RightFoot" ID="21">
+                                <Transform>
+                                    <Position X="0.000000" Y="-22.074507" Z="-421.206686"/>
+                                    <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                </Transform>
+                                <DefaultTransform>
+                                    <Position X="0.000000" Y="-22.074507" Z="-421.206686"/>
+                                    <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                </DefaultTransform>
+                                <DegreesOfFreedom>
+                                    <RotationX>
+                                        <Constraint LowerBound="-2.617994" UpperBound="2.617994"/>
+                                    </RotationX>
+                                    <RotationY>
+                                        <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                    </RotationY>
+                                    <RotationZ>
+                                        <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                    </RotationZ>
+                                </DegreesOfFreedom>
+                                <Endpoint/>
+                                <Markers>
+                                    <Marker Name="RHeelBack">
+                                        <Position X="12.337283" Y="-38.773582" Z="-27.941609"/>
+                                        <Weight>1.000000</Weight>
+                                    </Marker>
+                                    <Marker Name="RForefootIn">
+                                        <Position X="-33.859777" Y="154.838832" Z="-36.803867"/>
+                                        <Weight>1.000000</Weight>
+                                    </Marker>
+                                    <Marker Name="RForefootOut">
+                                        <Position X="58.534344" Y="145.420823" Z="-32.838846"/>
+                                        <Weight>1.000000</Weight>
+                                    </Marker>
+                                </Markers>
+                                <RigidBodies/>
+                                <Segment Name="RightToeBase" ID="22">
+                                    <Transform>
+                                        <Position X="0.000000" Y="95.857615" Z="-60.268927"/>
+                                        <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                    </Transform>
+                                    <DefaultTransform>
+                                        <Position X="0.000000" Y="95.857615" Z="-60.268927"/>
+                                        <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                    </DefaultTransform>
+                                    <DegreesOfFreedom>
+                                        <RotationX>
+                                            <Constraint LowerBound="-3.141593" UpperBound="3.141593"/>
+                                        </RotationX>
+                                        <RotationY>
+                                            <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                        </RotationY>
+                                        <RotationZ>
+                                            <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                        </RotationZ>
+                                    </DegreesOfFreedom>
+                                    <Endpoint X="0.000000" Y="109.359429" Z="0.000000"/>
+                                    <Markers>
+                                        <Marker Name="RForefootIn">
+                                            <Position X="-33.859777" Y="58.981216" Z="23.465060"/>
+                                            <Weight>1.000000</Weight>
+                                        </Marker>
+                                        <Marker Name="RToeTip">
+                                            <Position X="10.144044" Y="105.128924" Z="28.363574"/>
+                                            <Weight>1.000000</Weight>
+                                        </Marker>
+                                        <Marker Name="RForefootOut">
+                                            <Position X="58.534344" Y="49.563208" Z="27.430081"/>
+                                            <Weight>1.000000</Weight>
+                                        </Marker>
+                                    </Markers>
+                                    <RigidBodies/>
+                                </Segment>
+                            </Segment>
+                        </Segment>
+                    </Segment>
+                </Segment>
+            </Segments>
+        </Skeleton>
+        <Skeleton Name="Eli">
+            <Scale>1.000000</Scale>
+            <Segments>
+                <Segment Name="Hips" ID="23">
+                    <Transform>
+                        <Position X="0.000000" Y="0.000000" Z="900.478291"/>
+                        <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                    </Transform>
+                    <DefaultTransform>
+                        <Position X="0.000000" Y="0.000000" Z="900.478291"/>
+                        <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                    </DefaultTransform>
+                    <DegreesOfFreedom>
+                        <RotationX/>
+                        <RotationY/>
+                        <RotationZ/>
+                        <TranslationX/>
+                        <TranslationY/>
+                        <TranslationZ/>
+                    </DegreesOfFreedom>
+                    <Endpoint/>
+                    <Markers>
+                        <Marker Name="WaistRFront">
+                            <Position X="120.493294" Y="201.849499" Z="63.771278"/>
+                            <Weight>1.000000</Weight>
+                        </Marker>
+                        <Marker Name="WaistLBack">
+                            <Position X="-51.186670" Y="-19.946955" Z="87.653732"/>
+                            <Weight>1.000000</Weight>
+                        </Marker>
+                        <Marker Name="WaistLFront">
+                            <Position X="-120.493294" Y="196.685170" Z="49.338442"/>
+                            <Weight>1.000000</Weight>
+                        </Marker>
+                        <Marker Name="WaistRBack">
+                            <Position X="51.186670" Y="-23.074956" Z="84.433915"/>
+                            <Weight>1.000000</Weight>
+                        </Marker>
+                    </Markers>
+                    <RigidBodies/>
+                    <Segment Name="Spine" ID="24">
+                        <Transform>
+                            <Position X="-0.372575" Y="-4.439841" Z="128.397690"/>
+                            <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                        </Transform>
+                        <DefaultTransform>
+                            <Position X="-0.372575" Y="-4.439841" Z="128.397690"/>
+                            <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                        </DefaultTransform>
+                        <DegreesOfFreedom>
+                            <RotationX>
+                                <Constraint LowerBound="-2.094395" UpperBound="2.094395"/>
+                            </RotationX>
+                            <RotationY>
+                                <Constraint LowerBound="-2.094395" UpperBound="2.094395"/>
+                            </RotationY>
+                            <RotationZ>
+                                <Constraint LowerBound="-2.094395" UpperBound="2.094395"/>
+                            </RotationZ>
+                        </DegreesOfFreedom>
+                        <Endpoint/>
+                        <Markers>
+                            <Marker Name="WaistRBack">
+                                <Position X="51.140358" Y="-19.755686" Z="-43.963776"/>
+                                <Weight>1.000000</Weight>
+                            </Marker>
+                            <Marker Name="WaistLBack">
+                                <Position X="-51.140358" Y="-14.394675" Z="-40.743959"/>
+                                <Weight>1.000000</Weight>
+                            </Marker>
+                            <Marker Name="BackL">
+                                <Position X="-72.308670" Y="-20.537438" Z="106.712477"/>
+                                <Weight>1.000000</Weight>
+                            </Marker>
+                            <Marker Name="BackR">
+                                <Position X="88.264798" Y="-13.184765" Z="104.402017"/>
+                                <Weight>1.000000</Weight>
+                            </Marker>
+                        </Markers>
+                        <RigidBodies/>
+                        <Segment Name="Spine1" ID="25">
+                            <Transform>
+                                <Position X="0.000000" Y="8.537590" Z="105.884668"/>
+                                <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                            </Transform>
+                            <DefaultTransform>
+                                <Position X="0.000000" Y="8.537590" Z="105.884668"/>
+                                <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                            </DefaultTransform>
+                            <DegreesOfFreedom>
+                                <RotationX>
+                                    <Constraint LowerBound="-2.094395" UpperBound="2.094395"/>
+                                </RotationX>
+                                <RotationY>
+                                    <Constraint LowerBound="-2.094395" UpperBound="2.094395"/>
+                                </RotationY>
+                                <RotationZ>
+                                    <Constraint LowerBound="-2.094395" UpperBound="2.094395"/>
+                                </RotationZ>
+                            </DegreesOfFreedom>
+                            <Endpoint/>
+                            <Markers>
+                                <Marker Name="Chest">
+                                    <Position X="0.000000" Y="155.881742" Z="204.103058"/>
+                                    <Weight>1.000000</Weight>
+                                </Marker>
+                                <Marker Name="BackL">
+                                    <Position X="-72.308670" Y="-29.075029" Z="0.827809"/>
+                                    <Weight>1.000000</Weight>
+                                </Marker>
+                                <Marker Name="BackR">
+                                    <Position X="88.264798" Y="-21.722355" Z="-1.482651"/>
+                                    <Weight>1.000000</Weight>
+                                </Marker>
+                            </Markers>
+                            <RigidBodies/>
+                            <Segment Name="Spine2" ID="26">
+                                <Transform>
+                                    <Position X="0.000000" Y="12.806385" Z="137.650068"/>
+                                    <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                </Transform>
+                                <DefaultTransform>
+                                    <Position X="0.000000" Y="12.806385" Z="137.650068"/>
+                                    <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                </DefaultTransform>
+                                <DegreesOfFreedom>
+                                    <RotationX>
+                                        <Constraint LowerBound="-2.094395" UpperBound="2.094395"/>
+                                    </RotationX>
+                                    <RotationY>
+                                        <Constraint LowerBound="-2.094395" UpperBound="2.094395"/>
+                                    </RotationY>
+                                    <RotationZ>
+                                        <Constraint LowerBound="-2.094395" UpperBound="2.094395"/>
+                                    </RotationZ>
+                                </DegreesOfFreedom>
+                                <Endpoint/>
+                                <Markers>
+                                    <Marker Name="Chest">
+                                        <Position X="-0.000000" Y="143.075357" Z="66.452990"/>
+                                        <Weight>1.000000</Weight>
+                                    </Marker>
+                                    <Marker Name="SpineTop">
+                                        <Position X="-0.000000" Y="-38.419156" Z="137.650068"/>
+                                        <Weight>1.000000</Weight>
+                                    </Marker>
+                                </Markers>
+                                <RigidBodies/>
+                                <Segment Name="LeftShoulder" ID="27">
+                                    <Transform>
+                                        <Position X="-30.281661" Y="32.943816" Z="91.833305"/>
+                                        <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                    </Transform>
+                                    <DefaultTransform>
+                                        <Position X="-30.281661" Y="32.943816" Z="91.833305"/>
+                                        <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                    </DefaultTransform>
+                                    <DegreesOfFreedom>
+                                        <RotationX>
+                                            <Constraint LowerBound="-2.094395" UpperBound="2.094395"/>
+                                        </RotationX>
+                                        <RotationY>
+                                            <Constraint LowerBound="-1.570796" UpperBound="3.141593"/>
+                                        </RotationY>
+                                        <RotationZ>
+                                            <Constraint LowerBound="-2.094395" UpperBound="2.094395"/>
+                                        </RotationZ>
+                                    </DegreesOfFreedom>
+                                    <Endpoint/>
+                                    <Markers>
+                                        <Marker Name="LShoulderTop">
+                                            <Position X="-100.338490" Y="0.000000" Z="36.888300"/>
+                                            <Weight>1.000000</Weight>
+                                        </Marker>
+                                        <Marker Name="LShoulderBack">
+                                            <Position X="-66.226894" Y="-98.254374" Z="0.323879"/>
+                                            <Weight>1.000000</Weight>
+                                        </Marker>
+                                    </Markers>
+                                    <RigidBodies/>
+                                    <Segment Name="LeftArm" ID="28">
+                                        <Transform>
+                                            <Position X="-127.742765" Y="0.000000" Z="-5.465567"/>
+                                            <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                        </Transform>
+                                        <DefaultTransform>
+                                            <Position X="-127.742765" Y="0.000000" Z="-5.465567"/>
+                                            <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                        </DefaultTransform>
+                                        <DegreesOfFreedom>
+                                            <RotationX>
+                                                <Constraint LowerBound="-3.141593" UpperBound="3.141593"/>
+                                            </RotationX>
+                                            <RotationY>
+                                                <Constraint LowerBound="-3.665191" UpperBound="3.665191"/>
+                                            </RotationY>
+                                            <RotationZ>
+                                                <Constraint LowerBound="-3.141593" UpperBound="3.141593"/>
+                                            </RotationZ>
+                                        </DegreesOfFreedom>
+                                        <Endpoint/>
+                                        <Markers>
+                                            <Marker Name="LElbowOut">
+                                                <Position X="-270.315114" Y="-39.533734" Z="21.240230"/>
+                                                <Weight>1.000000</Weight>
+                                            </Marker>
+                                            <Marker Name="LArm">
+                                                <Position X="-145.831698" Y="-65.740343" Z="-9.315539"/>
+                                                <Weight>1.000000</Weight>
+                                            </Marker>
+                                        </Markers>
+                                        <RigidBodies/>
+                                        <Segment Name="LeftForeArm" ID="29">
+                                            <Transform>
+                                                <Position X="-270.315114" Y="0.000000" Z="-0.000000"/>
+                                                <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                            </Transform>
+                                            <DefaultTransform>
+                                                <Position X="-270.315114" Y="0.000000" Z="-0.000000"/>
+                                                <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                            </DefaultTransform>
+                                            <DegreesOfFreedom>
+                                                <RotationX>
+                                                    <Constraint LowerBound="-1.570796" UpperBound="4.188790"/>
+                                                </RotationX>
+                                                <RotationY>
+                                                    <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                                </RotationY>
+                                                <RotationZ>
+                                                    <Constraint LowerBound="-4.188790" UpperBound="1.570796"/>
+                                                </RotationZ>
+                                            </DegreesOfFreedom>
+                                            <Endpoint/>
+                                            <Markers>
+                                                <Marker Name="LElbowOut">
+                                                    <Position X="-0.000000" Y="-39.533734" Z="21.240230"/>
+                                                    <Weight>1.000000</Weight>
+                                                </Marker>
+                                                <Marker Name="LWristOut">
+                                                    <Position X="-216.572381" Y="-44.286673" Z="0.000000"/>
+                                                    <Weight>1.000000</Weight>
+                                                </Marker>
+                                                <Marker Name="LWristIn">
+                                                    <Position X="-200.402495" Y="44.286673" Z="0.000000"/>
+                                                    <Weight>1.000000</Weight>
+                                                </Marker>
+                                            </Markers>
+                                            <RigidBodies/>
+                                            <Segment Name="LeftHand" ID="30">
+                                                <Transform>
+                                                    <Position X="-208.487438" Y="0.000000" Z="0.000000"/>
+                                                    <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                                </Transform>
+                                                <DefaultTransform>
+                                                    <Position X="-208.487438" Y="0.000000" Z="0.000000"/>
+                                                    <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                                </DefaultTransform>
+                                                <DegreesOfFreedom>
+                                                    <RotationX>
+                                                        <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                                    </RotationX>
+                                                    <RotationY>
+                                                        <Constraint LowerBound="-2.617994" UpperBound="2.617994"/>
+                                                    </RotationY>
+                                                    <RotationZ>
+                                                        <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                                    </RotationZ>
+                                                </DegreesOfFreedom>
+                                                <Endpoint X="-83.343193" Y="15.774594" Z="0.000000"/>
+                                                <Markers>
+                                                    <Marker Name="LWristOut">
+                                                        <Position X="-8.372153" Y="-44.233276" Z="0.000000"/>
+                                                        <Weight>1.000000</Weight>
+                                                    </Marker>
+                                                    <Marker Name="LWristIn">
+                                                        <Position X="8.372153" Y="44.233276" Z="0.000000"/>
+                                                        <Weight>1.000000</Weight>
+                                                    </Marker>
+                                                    <Marker Name="LHandOut">
+                                                        <Position X="-93.195061" Y="-44.233276" Z="0.000000"/>
+                                                        <Weight>1.000000</Weight>
+                                                    </Marker>
+                                                    <Marker Name="LeftHandExtra">
+                                                        <Position X="-103.138284" Y="6.993818" Z="33.136862"/>
+                                                        <Weight>1.000000</Weight>
+                                                    </Marker>
+                                                </Markers>
+                                                <RigidBodies/>
+                                            </Segment>
+                                        </Segment>
+                                    </Segment>
+                                </Segment>
+                                <Segment Name="RightShoulder" ID="31">
+                                    <Transform>
+                                        <Position X="24.306813" Y="36.398410" Z="92.115230"/>
+                                        <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                    </Transform>
+                                    <DefaultTransform>
+                                        <Position X="24.306813" Y="36.398410" Z="92.115230"/>
+                                        <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                    </DefaultTransform>
+                                    <DegreesOfFreedom>
+                                        <RotationX>
+                                            <Constraint LowerBound="-2.094395" UpperBound="2.094395"/>
+                                        </RotationX>
+                                        <RotationY>
+                                            <Constraint LowerBound="-3.141593" UpperBound="1.570796"/>
+                                        </RotationY>
+                                        <RotationZ>
+                                            <Constraint LowerBound="-2.094395" UpperBound="2.094395"/>
+                                        </RotationZ>
+                                    </DegreesOfFreedom>
+                                    <Endpoint/>
+                                    <Markers>
+                                        <Marker Name="RShoulderTop">
+                                            <Position X="118.787767" Y="-0.000000" Z="47.819435"/>
+                                            <Weight>1.000000</Weight>
+                                        </Marker>
+                                        <Marker Name="RShoulderBack">
+                                            <Position X="85.135163" Y="-100.866474" Z="-8.974527"/>
+                                            <Weight>1.000000</Weight>
+                                        </Marker>
+                                    </Markers>
+                                    <RigidBodies/>
+                                    <Segment Name="RightArm" ID="32">
+                                        <Transform>
+                                            <Position X="146.192043" Y="-0.000000" Z="5.465567"/>
+                                            <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                        </Transform>
+                                        <DefaultTransform>
+                                            <Position X="146.192043" Y="-0.000000" Z="5.465567"/>
+                                            <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                        </DefaultTransform>
+                                        <DegreesOfFreedom>
+                                            <RotationX>
+                                                <Constraint LowerBound="-3.141593" UpperBound="3.141593"/>
+                                            </RotationX>
+                                            <RotationY>
+                                                <Constraint LowerBound="-3.665191" UpperBound="3.665191"/>
+                                            </RotationY>
+                                            <RotationZ>
+                                                <Constraint LowerBound="-3.141593" UpperBound="3.141593"/>
+                                            </RotationZ>
+                                        </DegreesOfFreedom>
+                                        <Endpoint/>
+                                        <Markers>
+                                            <Marker Name="RElbowOut">
+                                                <Position X="269.412021" Y="-5.418100" Z="31.162753"/>
+                                                <Weight>1.000000</Weight>
+                                            </Marker>
+                                            <Marker Name="RArm">
+                                                <Position X="157.051238" Y="-55.658915" Z="2.523737"/>
+                                                <Weight>1.000000</Weight>
+                                            </Marker>
+                                        </Markers>
+                                        <RigidBodies/>
+                                        <Segment Name="RightForeArm" ID="33">
+                                            <Transform>
+                                                <Position X="269.412021" Y="0.000000" Z="0.000000"/>
+                                                <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                            </Transform>
+                                            <DefaultTransform>
+                                                <Position X="269.412021" Y="0.000000" Z="0.000000"/>
+                                                <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                            </DefaultTransform>
+                                            <DegreesOfFreedom>
+                                                <RotationX>
+                                                    <Constraint LowerBound="-1.570796" UpperBound="4.188790"/>
+                                                </RotationX>
+                                                <RotationY>
+                                                    <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                                </RotationY>
+                                                <RotationZ>
+                                                    <Constraint LowerBound="-1.570796" UpperBound="4.188790"/>
+                                                </RotationZ>
+                                            </DegreesOfFreedom>
+                                            <Endpoint/>
+                                            <Markers>
+                                                <Marker Name="RElbowOut">
+                                                    <Position X="0.000000" Y="-5.418100" Z="31.162753"/>
+                                                    <Weight>1.000000</Weight>
+                                                </Marker>
+                                                <Marker Name="RWristOut">
+                                                    <Position X="203.954364" Y="-43.188950" Z="-0.000000"/>
+                                                    <Weight>1.000000</Weight>
+                                                </Marker>
+                                                <Marker Name="RWristIn">
+                                                    <Position X="202.199501" Y="43.188950" Z="0.000000"/>
+                                                    <Weight>1.000000</Weight>
+                                                </Marker>
+                                            </Markers>
+                                            <RigidBodies/>
+                                            <Segment Name="RightHand" ID="34">
+                                                <Transform>
+                                                    <Position X="203.076933" Y="0.000000" Z="0.000000"/>
+                                                    <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                                </Transform>
+                                                <DefaultTransform>
+                                                    <Position X="203.076933" Y="0.000000" Z="0.000000"/>
+                                                    <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                                </DefaultTransform>
+                                                <DegreesOfFreedom>
+                                                    <RotationX>
+                                                        <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                                    </RotationX>
+                                                    <RotationY>
+                                                        <Constraint LowerBound="-2.617994" UpperBound="2.617994"/>
+                                                    </RotationY>
+                                                    <RotationZ>
+                                                        <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                                    </RotationZ>
+                                                </DegreesOfFreedom>
+                                                <Endpoint X="79.185086" Y="9.707543" Z="0.000000"/>
+                                                <Markers>
+                                                    <Marker Name="RWristOut">
+                                                        <Position X="5.256407" Y="-42.876864" Z="-0.000000"/>
+                                                        <Weight>1.000000</Weight>
+                                                    </Marker>
+                                                    <Marker Name="RHandOut">
+                                                        <Position X="85.034312" Y="-42.876864" Z="0.000000"/>
+                                                        <Weight>1.000000</Weight>
+                                                    </Marker>
+                                                    <Marker Name="RWristIn">
+                                                        <Position X="-5.256407" Y="42.876864" Z="-0.000000"/>
+                                                        <Weight>1.000000</Weight>
+                                                    </Marker>
+                                                    <Marker Name="RightHandExtra">
+                                                        <Position X="98.872380" Y="8.822191" Z="18.182960"/>
+                                                        <Weight>1.000000</Weight>
+                                                    </Marker>
+                                                </Markers>
+                                                <RigidBodies/>
+                                            </Segment>
+                                        </Segment>
+                                    </Segment>
+                                </Segment>
+                                <Segment Name="Neck" ID="35">
+                                    <Transform>
+                                        <Position X="-0.000000" Y="12.806385" Z="137.650068"/>
+                                        <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                    </Transform>
+                                    <DefaultTransform>
+                                        <Position X="-0.000000" Y="12.806385" Z="137.650068"/>
+                                        <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                    </DefaultTransform>
+                                    <DegreesOfFreedom>
+                                        <RotationX>
+                                            <Constraint LowerBound="-2.617994" UpperBound="2.617994"/>
+                                        </RotationX>
+                                        <RotationY>
+                                            <Constraint LowerBound="-2.617994" UpperBound="2.617994"/>
+                                        </RotationY>
+                                        <RotationZ>
+                                            <Constraint LowerBound="-2.617994" UpperBound="2.617994"/>
+                                        </RotationZ>
+                                    </DegreesOfFreedom>
+                                    <Endpoint/>
+                                    <Markers>
+                                        <Marker Name="SpineTop">
+                                            <Position X="0.000000" Y="-51.225541" Z="0.000000"/>
+                                            <Weight>1.000000</Weight>
+                                        </Marker>
+                                        <Marker Name="HeadR">
+                                            <Position X="83.997610" Y="8.397257" Z="195.711475"/>
+                                            <Weight>1.000000</Weight>
+                                        </Marker>
+                                        <Marker Name="HeadL">
+                                            <Position X="-87.428422" Y="41.727945" Z="198.665157"/>
+                                            <Weight>1.000000</Weight>
+                                        </Marker>
+                                    </Markers>
+                                    <RigidBodies/>
+                                    <Segment Name="Head" ID="36">
+                                        <Transform>
+                                            <Position X="6.951818" Y="45.561600" Z="116.953867"/>
+                                            <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                        </Transform>
+                                        <DefaultTransform>
+                                            <Position X="6.951818" Y="45.561600" Z="116.953867"/>
+                                            <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                        </DefaultTransform>
+                                        <DegreesOfFreedom>
+                                            <RotationX>
+                                                <Constraint LowerBound="-2.617994" UpperBound="2.617994"/>
+                                            </RotationX>
+                                            <RotationY>
+                                                <Constraint LowerBound="-2.617994" UpperBound="2.617994"/>
+                                            </RotationY>
+                                            <RotationZ>
+                                                <Constraint LowerBound="-2.617994" UpperBound="2.617994"/>
+                                            </RotationZ>
+                                        </DegreesOfFreedom>
+                                        <Endpoint X="0.000000" Y="-0.000000" Z="167.555684"/>
+                                        <Markers>
+                                            <Marker Name="HeadFront">
+                                                <Position X="-1.294703" Y="60.330493" Z="133.001834"/>
+                                                <Weight>1.000000</Weight>
+                                            </Marker>
+                                            <Marker Name="HeadTop">
+                                                <Position X="0.000000" Y="-66.331816" Z="153.866818"/>
+                                                <Weight>1.000000</Weight>
+                                            </Marker>
+                                            <Marker Name="HeadR">
+                                                <Position X="85.916162" Y="-7.681663" Z="77.970561"/>
+                                                <Weight>1.000000</Weight>
+                                            </Marker>
+                                            <Marker Name="HeadL">
+                                                <Position X="-88.326345" Y="-15.863785" Z="86.866901"/>
+                                                <Weight>1.000000</Weight>
+                                            </Marker>
+                                        </Markers>
+                                        <RigidBodies/>
+                                    </Segment>
+                                </Segment>
+                            </Segment>
+                        </Segment>
+                    </Segment>
+                    <Segment Name="LeftUpLeg" ID="37">
+                        <Transform>
+                            <Position X="-96.589451" Y="50.931133" Z="-22.619309"/>
+                            <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                        </Transform>
+                        <DefaultTransform>
+                            <Position X="-96.589451" Y="50.931133" Z="-22.619309"/>
+                            <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                        </DefaultTransform>
+                        <DegreesOfFreedom>
+                            <RotationX>
+                                <Constraint LowerBound="-1.570796" UpperBound="3.665191"/>
+                            </RotationX>
+                            <RotationY>
+                                <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                            </RotationY>
+                            <RotationZ>
+                                <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                            </RotationZ>
+                        </DegreesOfFreedom>
+                        <Endpoint/>
+                        <Markers>
+                            <Marker Name="LThigh">
+                                <Position X="-4.857197" Y="124.539538" Z="-271.352888"/>
+                                <Weight>1.000000</Weight>
+                            </Marker>
+                            <Marker Name="LKneeOut">
+                                <Position X="-58.490179" Y="-1.777831" Z="-398.279795"/>
+                                <Weight>1.000000</Weight>
+                            </Marker>
+                        </Markers>
+                        <RigidBodies/>
+                        <Segment Name="LeftLeg" ID="38">
+                            <Transform>
+                                <Position X="0.000000" Y="-3.479476" Z="-398.708492"/>
+                                <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                            </Transform>
+                            <DefaultTransform>
+                                <Position X="0.000000" Y="-3.479476" Z="-398.708492"/>
+                                <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                            </DefaultTransform>
+                            <DegreesOfFreedom>
+                                <RotationX>
+                                    <Constraint LowerBound="-3.665191" UpperBound="1.570796"/>
+                                </RotationX>
+                                <RotationY>
+                                    <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                </RotationY>
+                                <RotationZ>
+                                    <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                </RotationZ>
+                            </DegreesOfFreedom>
+                            <Endpoint/>
+                            <Markers>
+                                <Marker Name="LKneeOut">
+                                    <Position X="-58.465689" Y="2.228910" Z="0.987702"/>
+                                    <Weight>1.000000</Weight>
+                                </Marker>
+                                <Marker Name="LShin">
+                                    <Position X="-10.240506" Y="46.955303" Z="-183.885649"/>
+                                    <Weight>1.000000</Weight>
+                                </Marker>
+                                <Marker Name="LAnkleOut">
+                                    <Position X="-46.375991" Y="-16.839737" Z="-388.468354"/>
+                                    <Weight>1.000000</Weight>
+                                </Marker>
+                            </Markers>
+                            <RigidBodies/>
+                            <Segment Name="LeftFoot" ID="39">
+                                <Transform>
+                                    <Position X="-0.000000" Y="-21.407370" Z="-408.476955"/>
+                                    <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                </Transform>
+                                <DefaultTransform>
+                                    <Position X="-0.000000" Y="-21.407370" Z="-408.476955"/>
+                                    <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                </DefaultTransform>
+                                <DegreesOfFreedom>
+                                    <RotationX>
+                                        <Constraint LowerBound="-2.617994" UpperBound="2.617994"/>
+                                    </RotationX>
+                                    <RotationY>
+                                        <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                    </RotationY>
+                                    <RotationZ>
+                                        <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                    </RotationZ>
+                                </DegreesOfFreedom>
+                                <Endpoint/>
+                                <Markers>
+                                    <Marker Name="LHeelBack">
+                                        <Position X="0.045247" Y="-68.175737" Z="-15.452522"/>
+                                        <Weight>1.000000</Weight>
+                                    </Marker>
+                                    <Marker Name="LForefootIn">
+                                        <Position X="49.884256" Y="147.578486" Z="-34.265360"/>
+                                        <Weight>1.000000</Weight>
+                                    </Marker>
+                                    <Marker Name="LForefootOut">
+                                        <Position X="-49.793762" Y="152.282825" Z="-41.363007"/>
+                                        <Weight>1.000000</Weight>
+                                    </Marker>
+                                </Markers>
+                                <RigidBodies/>
+                                <Segment Name="LeftToeBase" ID="40">
+                                    <Transform>
+                                        <Position X="0.000000" Y="98.206003" Z="-58.516497"/>
+                                        <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                    </Transform>
+                                    <DefaultTransform>
+                                        <Position X="0.000000" Y="98.206003" Z="-58.516497"/>
+                                        <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                    </DefaultTransform>
+                                    <DegreesOfFreedom>
+                                        <RotationX>
+                                            <Constraint LowerBound="-3.141593" UpperBound="3.141593"/>
+                                        </RotationX>
+                                        <RotationY>
+                                            <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                        </RotationY>
+                                        <RotationZ>
+                                            <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                        </RotationZ>
+                                    </DegreesOfFreedom>
+                                    <Endpoint X="0.000000" Y="90.501948" Z="0.000000"/>
+                                    <Markers>
+                                        <Marker Name="LForefootIn">
+                                            <Position X="49.884256" Y="49.372484" Z="24.251137"/>
+                                            <Weight>1.000000</Weight>
+                                        </Marker>
+                                        <Marker Name="LToeTip">
+                                            <Position X="5.960944" Y="80.342575" Z="41.232758"/>
+                                            <Weight>1.000000</Weight>
+                                        </Marker>
+                                        <Marker Name="LForefootOut">
+                                            <Position X="-49.793762" Y="54.076822" Z="17.153489"/>
+                                            <Weight>1.000000</Weight>
+                                        </Marker>
+                                    </Markers>
+                                    <RigidBodies/>
+                                </Segment>
+                            </Segment>
+                        </Segment>
+                    </Segment>
+                    <Segment Name="RightUpLeg" ID="41">
+                        <Transform>
+                            <Position X="96.589451" Y="50.931133" Z="-22.619309"/>
+                            <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                        </Transform>
+                        <DefaultTransform>
+                            <Position X="96.589451" Y="50.931133" Z="-22.619309"/>
+                            <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                        </DefaultTransform>
+                        <DegreesOfFreedom>
+                            <RotationX>
+                                <Constraint LowerBound="-1.570796" UpperBound="3.665191"/>
+                            </RotationX>
+                            <RotationY>
+                                <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                            </RotationY>
+                            <RotationZ>
+                                <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                            </RotationZ>
+                        </DegreesOfFreedom>
+                        <Endpoint/>
+                        <Markers>
+                            <Marker Name="RThigh">
+                                <Position X="11.941561" Y="118.060977" Z="-252.119151"/>
+                                <Weight>1.000000</Weight>
+                            </Marker>
+                            <Marker Name="RKneeOut">
+                                <Position X="60.836785" Y="-4.698204" Z="-391.475782"/>
+                                <Weight>1.000000</Weight>
+                            </Marker>
+                        </Markers>
+                        <RigidBodies/>
+                        <Segment Name="RightLeg" ID="42">
+                            <Transform>
+                                <Position X="0.000000" Y="-3.398399" Z="-389.418001"/>
+                                <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                            </Transform>
+                            <DefaultTransform>
+                                <Position X="0.000000" Y="-3.398399" Z="-389.418001"/>
+                                <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                            </DefaultTransform>
+                            <DegreesOfFreedom>
+                                <RotationX>
+                                    <Constraint LowerBound="-3.665191" UpperBound="1.570796"/>
+                                </RotationX>
+                                <RotationY>
+                                    <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                </RotationY>
+                                <RotationZ>
+                                    <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                </RotationZ>
+                            </DegreesOfFreedom>
+                            <Endpoint/>
+                            <Markers>
+                                <Marker Name="RKneeOut">
+                                    <Position X="60.883563" Y="-0.138632" Z="-0.459189"/>
+                                    <Weight>1.000000</Weight>
+                                </Marker>
+                                <Marker Name="RShin">
+                                    <Position X="6.499962" Y="43.022392" Z="-159.804284"/>
+                                    <Weight>1.000000</Weight>
+                                </Marker>
+                                <Marker Name="RAnkleOut">
+                                    <Position X="48.867640" Y="-20.297983" Z="-405.683175"/>
+                                    <Weight>1.000000</Weight>
+                                </Marker>
+                            </Markers>
+                            <RigidBodies/>
+                            <Segment Name="RightFoot" ID="43">
+                                <Transform>
+                                    <Position X="0.000000" Y="-22.299035" Z="-425.490932"/>
+                                    <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                </Transform>
+                                <DefaultTransform>
+                                    <Position X="0.000000" Y="-22.299035" Z="-425.490932"/>
+                                    <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                </DefaultTransform>
+                                <DegreesOfFreedom>
+                                    <RotationX>
+                                        <Constraint LowerBound="-2.617994" UpperBound="2.617994"/>
+                                    </RotationX>
+                                    <RotationY>
+                                        <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                    </RotationY>
+                                    <RotationZ>
+                                        <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                    </RotationZ>
+                                </DegreesOfFreedom>
+                                <Endpoint/>
+                                <Markers>
+                                    <Marker Name="RHeelBack">
+                                        <Position X="-0.207618" Y="-53.003286" Z="-12.898066"/>
+                                        <Weight>1.000000</Weight>
+                                    </Marker>
+                                    <Marker Name="RForefootIn">
+                                        <Position X="-44.956604" Y="160.848598" Z="-28.592057"/>
+                                        <Weight>1.000000</Weight>
+                                    </Marker>
+                                    <Marker Name="RForefootOut">
+                                        <Position X="44.541368" Y="173.037169" Z="-31.028966"/>
+                                        <Weight>1.000000</Weight>
+                                    </Marker>
+                                </Markers>
+                                <RigidBodies/>
+                                <Segment Name="RightToeBase" ID="44">
+                                    <Transform>
+                                        <Position X="0.000000" Y="101.272355" Z="-60.885453"/>
+                                        <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                    </Transform>
+                                    <DefaultTransform>
+                                        <Position X="0.000000" Y="101.272355" Z="-60.885453"/>
+                                        <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                    </DefaultTransform>
+                                    <DegreesOfFreedom>
+                                        <RotationX>
+                                            <Constraint LowerBound="-3.141593" UpperBound="3.141593"/>
+                                        </RotationX>
+                                        <RotationY>
+                                            <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                        </RotationY>
+                                        <RotationZ>
+                                            <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                        </RotationZ>
+                                    </DegreesOfFreedom>
+                                    <Endpoint X="-0.000000" Y="109.306950" Z="0.000000"/>
+                                    <Markers>
+                                        <Marker Name="RForefootIn">
+                                            <Position X="-44.956604" Y="59.576243" Z="32.293396"/>
+                                            <Weight>1.000000</Weight>
+                                        </Marker>
+                                        <Marker Name="RToeTip">
+                                            <Position X="-0.856658" Y="99.633616" Z="44.949060"/>
+                                            <Weight>1.000000</Weight>
+                                        </Marker>
+                                        <Marker Name="RForefootOut">
+                                            <Position X="44.541368" Y="71.764814" Z="29.856487"/>
+                                            <Weight>1.000000</Weight>
+                                        </Marker>
+                                    </Markers>
+                                    <RigidBodies/>
+                                </Segment>
+                            </Segment>
+                        </Segment>
+                    </Segment>
+                </Segment>
+            </Segments>
+        </Skeleton>
+        <Skeleton Name="Sten">
+            <Scale>1.000000</Scale>
+            <Segments>
+                <Segment Name="Hips" ID="45">
+                    <Transform>
+                        <Position X="0.000000" Y="0.000000" Z="972.486242"/>
+                        <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                    </Transform>
+                    <DefaultTransform>
+                        <Position X="0.000000" Y="0.000000" Z="972.486242"/>
+                        <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                    </DefaultTransform>
+                    <DegreesOfFreedom>
+                        <RotationX/>
+                        <RotationY/>
+                        <RotationZ/>
+                        <TranslationX/>
+                        <TranslationY/>
+                        <TranslationZ/>
+                    </DegreesOfFreedom>
+                    <Endpoint/>
+                    <Markers>
+                        <Marker Name="WaistRFront">
+                            <Position X="118.019712" Y="202.430880" Z="93.252444"/>
+                            <Weight>1.000000</Weight>
+                        </Marker>
+                        <Marker Name="WaistLBack">
+                            <Position X="-47.460545" Y="-21.582917" Z="90.383186"/>
+                            <Weight>1.000000</Weight>
+                        </Marker>
+                        <Marker Name="WaistLFront">
+                            <Position X="-118.019712" Y="207.732855" Z="82.235958"/>
+                            <Weight>1.000000</Weight>
+                        </Marker>
+                        <Marker Name="WaistRBack">
+                            <Position X="47.460545" Y="-23.658067" Z="90.580748"/>
+                            <Weight>1.000000</Weight>
+                        </Marker>
+                    </Markers>
+                    <RigidBodies/>
+                    <Segment Name="Spine" ID="46">
+                        <Transform>
+                            <Position X="0.379523" Y="-1.621216" Z="140.194641"/>
+                            <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                        </Transform>
+                        <DefaultTransform>
+                            <Position X="0.379523" Y="-1.621216" Z="140.194641"/>
+                            <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                        </DefaultTransform>
+                        <DegreesOfFreedom>
+                            <RotationX>
+                                <Constraint LowerBound="-2.094395" UpperBound="2.094395"/>
+                            </RotationX>
+                            <RotationY>
+                                <Constraint LowerBound="-2.094395" UpperBound="2.094395"/>
+                            </RotationY>
+                            <RotationZ>
+                                <Constraint LowerBound="-2.094395" UpperBound="2.094395"/>
+                            </RotationZ>
+                        </DegreesOfFreedom>
+                        <Endpoint/>
+                        <Markers>
+                            <Marker Name="WaistRBack">
+                                <Position X="47.471545" Y="-21.182488" Z="-49.613893"/>
+                                <Weight>1.000000</Weight>
+                            </Marker>
+                            <Marker Name="WaistLBack">
+                                <Position X="-47.471545" Y="-20.822922" Z="-49.811455"/>
+                                <Weight>1.000000</Weight>
+                            </Marker>
+                            <Marker Name="BackL">
+                                <Position X="-121.615804" Y="-47.767257" Z="205.217982"/>
+                                <Weight>1.000000</Weight>
+                            </Marker>
+                            <Marker Name="BackR">
+                                <Position X="112.201753" Y="-57.204275" Z="200.493575"/>
+                                <Weight>1.000000</Weight>
+                            </Marker>
+                        </Markers>
+                        <RigidBodies/>
+                        <Segment Name="Spine1" ID="47">
+                            <Transform>
+                                <Position X="-0.000000" Y="10.501353" Z="124.281684"/>
+                                <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                            </Transform>
+                            <DefaultTransform>
+                                <Position X="-0.000000" Y="10.501353" Z="124.281684"/>
+                                <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                            </DefaultTransform>
+                            <DegreesOfFreedom>
+                                <RotationX>
+                                    <Constraint LowerBound="-2.094395" UpperBound="2.094395"/>
+                                </RotationX>
+                                <RotationY>
+                                    <Constraint LowerBound="-2.094395" UpperBound="2.094395"/>
+                                </RotationY>
+                                <RotationZ>
+                                    <Constraint LowerBound="-2.094395" UpperBound="2.094395"/>
+                                </RotationZ>
+                            </DegreesOfFreedom>
+                            <Endpoint/>
+                            <Markers>
+                                <Marker Name="Chest">
+                                    <Position X="0.000000" Y="192.108207" Z="202.703862"/>
+                                    <Weight>1.000000</Weight>
+                                </Marker>
+                                <Marker Name="BackL">
+                                    <Position X="-121.615804" Y="-58.268609" Z="80.936297"/>
+                                    <Weight>1.000000</Weight>
+                                </Marker>
+                                <Marker Name="BackR">
+                                    <Position X="112.201753" Y="-67.705628" Z="76.211890"/>
+                                    <Weight>1.000000</Weight>
+                                </Marker>
+                            </Markers>
+                            <RigidBodies/>
+                            <Segment Name="Spine2" ID="48">
+                                <Transform>
+                                    <Position X="0.000000" Y="15.752029" Z="161.566190"/>
+                                    <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                </Transform>
+                                <DefaultTransform>
+                                    <Position X="0.000000" Y="15.752029" Z="161.566190"/>
+                                    <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                </DefaultTransform>
+                                <DegreesOfFreedom>
+                                    <RotationX>
+                                        <Constraint LowerBound="-2.094395" UpperBound="2.094395"/>
+                                    </RotationX>
+                                    <RotationY>
+                                        <Constraint LowerBound="-2.094395" UpperBound="2.094395"/>
+                                    </RotationY>
+                                    <RotationZ>
+                                        <Constraint LowerBound="-2.094395" UpperBound="2.094395"/>
+                                    </RotationZ>
+                                </DegreesOfFreedom>
+                                <Endpoint/>
+                                <Markers>
+                                    <Marker Name="Chest">
+                                        <Position X="0.000000" Y="176.356178" Z="41.137672"/>
+                                        <Weight>1.000000</Weight>
+                                    </Marker>
+                                    <Marker Name="SpineTop">
+                                        <Position X="0.000000" Y="-47.256087" Z="161.566190"/>
+                                        <Weight>1.000000</Weight>
+                                    </Marker>
+                                </Markers>
+                                <RigidBodies/>
+                                <Segment Name="LeftShoulder" ID="49">
+                                    <Transform>
+                                        <Position X="-28.373711" Y="-0.651255" Z="121.508005"/>
+                                        <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                    </Transform>
+                                    <DefaultTransform>
+                                        <Position X="-28.373711" Y="-0.651255" Z="121.508005"/>
+                                        <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                    </DefaultTransform>
+                                    <DegreesOfFreedom>
+                                        <RotationX>
+                                            <Constraint LowerBound="-2.094395" UpperBound="2.094395"/>
+                                        </RotationX>
+                                        <RotationY>
+                                            <Constraint LowerBound="-1.570796" UpperBound="3.141593"/>
+                                        </RotationY>
+                                        <RotationZ>
+                                            <Constraint LowerBound="-2.094395" UpperBound="2.094395"/>
+                                        </RotationZ>
+                                    </DegreesOfFreedom>
+                                    <Endpoint/>
+                                    <Markers>
+                                        <Marker Name="LShoulderTop">
+                                            <Position X="-119.442865" Y="-0.000000" Z="44.695971"/>
+                                            <Weight>1.000000</Weight>
+                                        </Marker>
+                                        <Marker Name="LShoulderBack">
+                                            <Position X="-113.495264" Y="-78.273147" Z="7.114521"/>
+                                            <Weight>1.000000</Weight>
+                                        </Marker>
+                                    </Markers>
+                                    <RigidBodies/>
+                                    <Segment Name="LeftArm" ID="50">
+                                        <Transform>
+                                            <Position X="-147.842399" Y="-0.000000" Z="-5.016703"/>
+                                            <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                        </Transform>
+                                        <DefaultTransform>
+                                            <Position X="-147.842399" Y="-0.000000" Z="-5.016703"/>
+                                            <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                        </DefaultTransform>
+                                        <DegreesOfFreedom>
+                                            <RotationX>
+                                                <Constraint LowerBound="-3.141593" UpperBound="3.141593"/>
+                                            </RotationX>
+                                            <RotationY>
+                                                <Constraint LowerBound="-3.665191" UpperBound="3.665191"/>
+                                            </RotationY>
+                                            <RotationZ>
+                                                <Constraint LowerBound="-3.141593" UpperBound="3.141593"/>
+                                            </RotationZ>
+                                        </DegreesOfFreedom>
+                                        <Endpoint/>
+                                        <Markers>
+                                            <Marker Name="LElbowOut">
+                                                <Position X="-270.954383" Y="-30.376429" Z="43.225992"/>
+                                                <Weight>1.000000</Weight>
+                                            </Marker>
+                                            <Marker Name="LArm">
+                                                <Position X="-169.908014" Y="-77.283636" Z="-3.965808"/>
+                                                <Weight>1.000000</Weight>
+                                            </Marker>
+                                        </Markers>
+                                        <RigidBodies/>
+                                        <Segment Name="LeftForeArm" ID="51">
+                                            <Transform>
+                                                <Position X="-270.954383" Y="-0.000000" Z="-0.000000"/>
+                                                <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                            </Transform>
+                                            <DefaultTransform>
+                                                <Position X="-270.954383" Y="-0.000000" Z="-0.000000"/>
+                                                <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                            </DefaultTransform>
+                                            <DegreesOfFreedom>
+                                                <RotationX>
+                                                    <Constraint LowerBound="-1.570796" UpperBound="4.188790"/>
+                                                </RotationX>
+                                                <RotationY>
+                                                    <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                                </RotationY>
+                                                <RotationZ>
+                                                    <Constraint LowerBound="-4.188790" UpperBound="1.570796"/>
+                                                </RotationZ>
+                                            </DegreesOfFreedom>
+                                            <Endpoint/>
+                                            <Markers>
+                                                <Marker Name="LElbowOut">
+                                                    <Position X="-0.000000" Y="-30.376429" Z="43.225992"/>
+                                                    <Weight>1.000000</Weight>
+                                                </Marker>
+                                                <Marker Name="LWristOut">
+                                                    <Position X="-271.010624" Y="-49.302917" Z="0.000000"/>
+                                                    <Weight>1.000000</Weight>
+                                                </Marker>
+                                                <Marker Name="LWristIn">
+                                                    <Position X="-274.128197" Y="49.302917" Z="-0.000000"/>
+                                                    <Weight>1.000000</Weight>
+                                                </Marker>
+                                            </Markers>
+                                            <RigidBodies/>
+                                            <Segment Name="LeftHand" ID="52">
+                                                <Transform>
+                                                    <Position X="-272.569410" Y="0.000000" Z="-0.000000"/>
+                                                    <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                                </Transform>
+                                                <DefaultTransform>
+                                                    <Position X="-272.569410" Y="0.000000" Z="-0.000000"/>
+                                                    <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                                </DefaultTransform>
+                                                <DegreesOfFreedom>
+                                                    <RotationX>
+                                                        <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                                    </RotationX>
+                                                    <RotationY>
+                                                        <Constraint LowerBound="-2.617994" UpperBound="2.617994"/>
+                                                    </RotationY>
+                                                    <RotationZ>
+                                                        <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                                    </RotationZ>
+                                                </DegreesOfFreedom>
+                                                <Endpoint X="-86.750908" Y="-3.576851" Z="0.000000"/>
+                                                <Markers>
+                                                    <Marker Name="LWristOut">
+                                                        <Position X="2.032112" Y="-49.285677" Z="0.000000"/>
+                                                        <Weight>1.000000</Weight>
+                                                    </Marker>
+                                                    <Marker Name="LWristIn">
+                                                        <Position X="-2.032112" Y="49.285677" Z="0.000000"/>
+                                                        <Weight>1.000000</Weight>
+                                                    </Marker>
+                                                    <Marker Name="LHandOut">
+                                                        <Position X="-84.792504" Y="-49.285677" Z="0.000000"/>
+                                                        <Weight>1.000000</Weight>
+                                                    </Marker>
+                                                </Markers>
+                                                <RigidBodies/>
+                                            </Segment>
+                                        </Segment>
+                                    </Segment>
+                                </Segment>
+                                <Segment Name="RightShoulder" ID="53">
+                                    <Transform>
+                                        <Position X="28.417140" Y="-0.354867" Z="120.892517"/>
+                                        <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                    </Transform>
+                                    <DefaultTransform>
+                                        <Position X="28.417140" Y="-0.354867" Z="120.892517"/>
+                                        <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                    </DefaultTransform>
+                                    <DegreesOfFreedom>
+                                        <RotationX>
+                                            <Constraint LowerBound="-2.094395" UpperBound="2.094395"/>
+                                        </RotationX>
+                                        <RotationY>
+                                            <Constraint LowerBound="-3.141593" UpperBound="1.570796"/>
+                                        </RotationY>
+                                        <RotationZ>
+                                            <Constraint LowerBound="-2.094395" UpperBound="2.094395"/>
+                                        </RotationZ>
+                                    </DegreesOfFreedom>
+                                    <Endpoint/>
+                                    <Markers>
+                                        <Marker Name="RShoulderTop">
+                                            <Position X="107.580226" Y="0.000000" Z="54.729377"/>
+                                            <Weight>1.000000</Weight>
+                                        </Marker>
+                                        <Marker Name="RShoulderBack">
+                                            <Position X="106.777324" Y="-85.064465" Z="21.320414"/>
+                                            <Weight>1.000000</Weight>
+                                        </Marker>
+                                    </Markers>
+                                    <RigidBodies/>
+                                    <Segment Name="RightArm" ID="54">
+                                        <Transform>
+                                            <Position X="135.979760" Y="0.000000" Z="5.016703"/>
+                                            <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                        </Transform>
+                                        <DefaultTransform>
+                                            <Position X="135.979760" Y="0.000000" Z="5.016703"/>
+                                            <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                        </DefaultTransform>
+                                        <DegreesOfFreedom>
+                                            <RotationX>
+                                                <Constraint LowerBound="-3.141593" UpperBound="3.141593"/>
+                                            </RotationX>
+                                            <RotationY>
+                                                <Constraint LowerBound="-3.665191" UpperBound="3.665191"/>
+                                            </RotationY>
+                                            <RotationZ>
+                                                <Constraint LowerBound="-3.141593" UpperBound="3.141593"/>
+                                            </RotationZ>
+                                        </DegreesOfFreedom>
+                                        <Endpoint/>
+                                        <Markers>
+                                            <Marker Name="RElbowOut">
+                                                <Position X="292.810092" Y="-55.981534" Z="15.742795"/>
+                                                <Weight>1.000000</Weight>
+                                            </Marker>
+                                            <Marker Name="RArm">
+                                                <Position X="162.060528" Y="-85.616393" Z="-26.674943"/>
+                                                <Weight>1.000000</Weight>
+                                            </Marker>
+                                        </Markers>
+                                        <RigidBodies/>
+                                        <Segment Name="RightForeArm" ID="55">
+                                            <Transform>
+                                                <Position X="292.810092" Y="0.000000" Z="-0.000000"/>
+                                                <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                            </Transform>
+                                            <DefaultTransform>
+                                                <Position X="292.810092" Y="0.000000" Z="-0.000000"/>
+                                                <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                            </DefaultTransform>
+                                            <DegreesOfFreedom>
+                                                <RotationX>
+                                                    <Constraint LowerBound="-1.570796" UpperBound="4.188790"/>
+                                                </RotationX>
+                                                <RotationY>
+                                                    <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                                </RotationY>
+                                                <RotationZ>
+                                                    <Constraint LowerBound="-1.570796" UpperBound="4.188790"/>
+                                                </RotationZ>
+                                            </DegreesOfFreedom>
+                                            <Endpoint/>
+                                            <Markers>
+                                                <Marker Name="RElbowOut">
+                                                    <Position X="0.000000" Y="-55.981534" Z="15.742795"/>
+                                                    <Weight>1.000000</Weight>
+                                                </Marker>
+                                                <Marker Name="RWristOut">
+                                                    <Position X="257.712643" Y="-49.628441" Z="0.000000"/>
+                                                    <Weight>1.000000</Weight>
+                                                </Marker>
+                                                <Marker Name="RWristIn">
+                                                    <Position X="253.202467" Y="49.628441" Z="-0.000000"/>
+                                                    <Weight>1.000000</Weight>
+                                                </Marker>
+                                            </Markers>
+                                            <RigidBodies/>
+                                            <Segment Name="RightHand" ID="56">
+                                                <Transform>
+                                                    <Position X="255.457555" Y="0.000000" Z="-0.000000"/>
+                                                    <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                                </Transform>
+                                                <DefaultTransform>
+                                                    <Position X="255.457555" Y="0.000000" Z="-0.000000"/>
+                                                    <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                                </DefaultTransform>
+                                                <DegreesOfFreedom>
+                                                    <RotationX>
+                                                        <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                                    </RotationX>
+                                                    <RotationY>
+                                                        <Constraint LowerBound="-2.617994" UpperBound="2.617994"/>
+                                                    </RotationY>
+                                                    <RotationZ>
+                                                        <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                                    </RotationZ>
+                                                </DegreesOfFreedom>
+                                                <Endpoint X="92.430674" Y="7.644878" Z="0.000000"/>
+                                                <Markers>
+                                                    <Marker Name="RWristOut">
+                                                        <Position X="4.094987" Y="-49.510592" Z="0.000000"/>
+                                                        <Weight>1.000000</Weight>
+                                                    </Marker>
+                                                    <Marker Name="RHandOut">
+                                                        <Position X="96.841274" Y="-49.510592" Z="0.000000"/>
+                                                        <Weight>1.000000</Weight>
+                                                    </Marker>
+                                                    <Marker Name="RWristIn">
+                                                        <Position X="-4.094987" Y="49.510592" Z="0.000000"/>
+                                                        <Weight>1.000000</Weight>
+                                                    </Marker>
+                                                </Markers>
+                                                <RigidBodies/>
+                                            </Segment>
+                                        </Segment>
+                                    </Segment>
+                                </Segment>
+                                <Segment Name="Neck" ID="57">
+                                    <Transform>
+                                        <Position X="0.000000" Y="15.752029" Z="161.566190"/>
+                                        <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                    </Transform>
+                                    <DefaultTransform>
+                                        <Position X="0.000000" Y="15.752029" Z="161.566190"/>
+                                        <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                    </DefaultTransform>
+                                    <DegreesOfFreedom>
+                                        <RotationX>
+                                            <Constraint LowerBound="-2.617994" UpperBound="2.617994"/>
+                                        </RotationX>
+                                        <RotationY>
+                                            <Constraint LowerBound="-2.617994" UpperBound="2.617994"/>
+                                        </RotationY>
+                                        <RotationZ>
+                                            <Constraint LowerBound="-2.617994" UpperBound="2.617994"/>
+                                        </RotationZ>
+                                    </DegreesOfFreedom>
+                                    <Endpoint/>
+                                    <Markers>
+                                        <Marker Name="SpineTop">
+                                            <Position X="-0.000000" Y="-63.008116" Z="0.000000"/>
+                                            <Weight>1.000000</Weight>
+                                        </Marker>
+                                        <Marker Name="HeadR">
+                                            <Position X="105.881060" Y="7.909697" Z="177.943518"/>
+                                            <Weight>1.000000</Weight>
+                                        </Marker>
+                                        <Marker Name="HeadL">
+                                            <Position X="-88.863476" Y="-8.447384" Z="183.784744"/>
+                                            <Weight>1.000000</Weight>
+                                        </Marker>
+                                    </Markers>
+                                    <RigidBodies/>
+                                    <Segment Name="Head" ID="58">
+                                        <Transform>
+                                            <Position X="3.279014" Y="22.264354" Z="95.795726"/>
+                                            <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                        </Transform>
+                                        <DefaultTransform>
+                                            <Position X="3.279014" Y="22.264354" Z="95.795726"/>
+                                            <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                        </DefaultTransform>
+                                        <DegreesOfFreedom>
+                                            <RotationX>
+                                                <Constraint LowerBound="-2.617994" UpperBound="2.617994"/>
+                                            </RotationX>
+                                            <RotationY>
+                                                <Constraint LowerBound="-2.617994" UpperBound="2.617994"/>
+                                            </RotationY>
+                                            <RotationZ>
+                                                <Constraint LowerBound="-2.617994" UpperBound="2.617994"/>
+                                            </RotationZ>
+                                        </DegreesOfFreedom>
+                                        <Endpoint X="0.000000" Y="0.000000" Z="201.021258"/>
+                                        <Markers>
+                                            <Marker Name="HeadFront">
+                                                <Position X="1.907371" Y="102.560558" Z="143.554811"/>
+                                                <Weight>1.000000</Weight>
+                                            </Marker>
+                                            <Marker Name="HeadTop">
+                                                <Position X="-0.000000" Y="-41.085636" Z="196.777836"/>
+                                                <Weight>1.000000</Weight>
+                                            </Marker>
+                                            <Marker Name="HeadR">
+                                                <Position X="98.118516" Y="-11.184899" Z="87.915588"/>
+                                                <Weight>1.000000</Weight>
+                                            </Marker>
+                                            <Marker Name="HeadL">
+                                                <Position X="-97.318438" Y="-16.530934" Z="86.205373"/>
+                                                <Weight>1.000000</Weight>
+                                            </Marker>
+                                        </Markers>
+                                        <RigidBodies/>
+                                    </Segment>
+                                </Segment>
+                            </Segment>
+                        </Segment>
+                    </Segment>
+                    <Segment Name="LeftUpLeg" ID="59">
+                        <Transform>
+                            <Position X="-94.542336" Y="48.286260" Z="-15.878161"/>
+                            <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                        </Transform>
+                        <DefaultTransform>
+                            <Position X="-94.542336" Y="48.286260" Z="-15.878161"/>
+                            <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                        </DefaultTransform>
+                        <DegreesOfFreedom>
+                            <RotationX>
+                                <Constraint LowerBound="-1.570796" UpperBound="3.665191"/>
+                            </RotationX>
+                            <RotationY>
+                                <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                            </RotationY>
+                            <RotationZ>
+                                <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                            </RotationZ>
+                        </DegreesOfFreedom>
+                        <Endpoint/>
+                        <Markers>
+                            <Marker Name="LThigh">
+                                <Position X="10.896551" Y="101.060231" Z="-320.575767"/>
+                                <Weight>1.000000</Weight>
+                            </Marker>
+                            <Marker Name="LKneeOut">
+                                <Position X="-68.412011" Y="-4.942860" Z="-418.608362"/>
+                                <Weight>1.000000</Weight>
+                            </Marker>
+                        </Markers>
+                        <RigidBodies/>
+                        <Segment Name="LeftLeg" ID="60">
+                            <Transform>
+                                <Position X="0.000000" Y="-3.598896" Z="-412.392638"/>
+                                <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                            </Transform>
+                            <DefaultTransform>
+                                <Position X="0.000000" Y="-3.598896" Z="-412.392638"/>
+                                <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                            </DefaultTransform>
+                            <DegreesOfFreedom>
+                                <RotationX>
+                                    <Constraint LowerBound="-3.665191" UpperBound="1.570796"/>
+                                </RotationX>
+                                <RotationY>
+                                    <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                </RotationY>
+                                <RotationZ>
+                                    <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                </RotationZ>
+                            </DegreesOfFreedom>
+                            <Endpoint/>
+                            <Markers>
+                                <Marker Name="LKneeOut">
+                                    <Position X="-68.647197" Y="2.694809" Z="-0.972123"/>
+                                    <Weight>1.000000</Weight>
+                                </Marker>
+                                <Marker Name="LShin">
+                                    <Position X="-31.176663" Y="34.089611" Z="-225.845927"/>
+                                    <Weight>1.000000</Weight>
+                                </Marker>
+                                <Marker Name="LAnkleOut">
+                                    <Position X="-55.404543" Y="-24.921629" Z="-457.993345"/>
+                                    <Weight>1.000000</Weight>
+                                </Marker>
+                            </Markers>
+                            <RigidBodies/>
+                            <Segment Name="LeftFoot" ID="61">
+                                <Transform>
+                                    <Position X="0.000000" Y="-25.145835" Z="-479.811113"/>
+                                    <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                </Transform>
+                                <DefaultTransform>
+                                    <Position X="0.000000" Y="-25.145835" Z="-479.811113"/>
+                                    <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                </DefaultTransform>
+                                <DegreesOfFreedom>
+                                    <RotationX>
+                                        <Constraint LowerBound="-2.617994" UpperBound="2.617994"/>
+                                    </RotationX>
+                                    <RotationY>
+                                        <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                    </RotationY>
+                                    <RotationZ>
+                                        <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                    </RotationZ>
+                                </DegreesOfFreedom>
+                                <Endpoint/>
+                                <Markers>
+                                    <Marker Name="LHeelBack">
+                                        <Position X="-2.313921" Y="-73.230766" Z="-2.724642"/>
+                                        <Weight>1.000000</Weight>
+                                    </Marker>
+                                    <Marker Name="LForefootIn">
+                                        <Position X="54.582685" Y="130.375772" Z="-36.353606"/>
+                                        <Weight>1.000000</Weight>
+                                    </Marker>
+                                    <Marker Name="LForefootOut">
+                                        <Position X="-59.210526" Y="138.382740" Z="-27.883141"/>
+                                        <Weight>1.000000</Weight>
+                                    </Marker>
+                                </Markers>
+                                <RigidBodies/>
+                                <Segment Name="LeftToeBase" ID="62">
+                                    <Transform>
+                                        <Position X="0.000000" Y="116.426652" Z="-68.706948"/>
+                                        <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                    </Transform>
+                                    <DefaultTransform>
+                                        <Position X="0.000000" Y="116.426652" Z="-68.706948"/>
+                                        <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                    </DefaultTransform>
+                                    <DegreesOfFreedom>
+                                        <RotationX>
+                                            <Constraint LowerBound="-3.141593" UpperBound="3.141593"/>
+                                        </RotationX>
+                                        <RotationY>
+                                            <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                        </RotationY>
+                                        <RotationZ>
+                                            <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                        </RotationZ>
+                                    </DegreesOfFreedom>
+                                    <Endpoint X="-0.000000" Y="116.979206" Z="0.000000"/>
+                                    <Markers>
+                                        <Marker Name="LForefootIn">
+                                            <Position X="54.582685" Y="13.949120" Z="32.353343"/>
+                                            <Weight>1.000000</Weight>
+                                        </Marker>
+                                        <Marker Name="LToeTip">
+                                            <Position X="11.862022" Y="103.676789" Z="52.863508"/>
+                                            <Weight>1.000000</Weight>
+                                        </Marker>
+                                        <Marker Name="LForefootOut">
+                                            <Position X="-59.210526" Y="21.956088" Z="40.823808"/>
+                                            <Weight>1.000000</Weight>
+                                        </Marker>
+                                    </Markers>
+                                    <RigidBodies/>
+                                </Segment>
+                            </Segment>
+                        </Segment>
+                    </Segment>
+                    <Segment Name="RightUpLeg" ID="63">
+                        <Transform>
+                            <Position X="94.542336" Y="48.286260" Z="-15.878161"/>
+                            <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                        </Transform>
+                        <DefaultTransform>
+                            <Position X="94.542336" Y="48.286260" Z="-15.878161"/>
+                            <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                        </DefaultTransform>
+                        <DegreesOfFreedom>
+                            <RotationX>
+                                <Constraint LowerBound="-1.570796" UpperBound="3.665191"/>
+                            </RotationX>
+                            <RotationY>
+                                <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                            </RotationY>
+                            <RotationZ>
+                                <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                            </RotationZ>
+                        </DegreesOfFreedom>
+                        <Endpoint/>
+                        <Markers>
+                            <Marker Name="RThigh">
+                                <Position X="-6.511385" Y="112.258131" Z="-296.254394"/>
+                                <Weight>1.000000</Weight>
+                            </Marker>
+                            <Marker Name="RKneeOut">
+                                <Position X="64.892402" Y="-3.303382" Z="-426.852249"/>
+                                <Weight>1.000000</Weight>
+                            </Marker>
+                        </Markers>
+                        <RigidBodies/>
+                        <Segment Name="RightLeg" ID="64">
+                            <Transform>
+                                <Position X="0.000000" Y="-3.696905" Z="-423.623368"/>
+                                <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                            </Transform>
+                            <DefaultTransform>
+                                <Position X="0.000000" Y="-3.696905" Z="-423.623368"/>
+                                <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                            </DefaultTransform>
+                            <DegreesOfFreedom>
+                                <RotationX>
+                                    <Constraint LowerBound="-3.665191" UpperBound="1.570796"/>
+                                </RotationX>
+                                <RotationY>
+                                    <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                </RotationY>
+                                <RotationZ>
+                                    <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                </RotationZ>
+                            </DegreesOfFreedom>
+                            <Endpoint/>
+                            <Markers>
+                                <Marker Name="RKneeOut">
+                                    <Position X="64.911693" Y="1.617873" Z="-2.336452"/>
+                                    <Weight>1.000000</Weight>
+                                </Marker>
+                                <Marker Name="RShin">
+                                    <Position X="32.639632" Y="28.897594" Z="-196.845441"/>
+                                    <Weight>1.000000</Weight>
+                                </Marker>
+                                <Marker Name="RAnkleOut">
+                                    <Position X="52.817554" Y="-24.550557" Z="-434.535257"/>
+                                    <Weight>1.000000</Weight>
+                                </Marker>
+                            </Markers>
+                            <RigidBodies/>
+                            <Segment Name="RightFoot" ID="65">
+                                <Transform>
+                                    <Position X="0.000000" Y="-23.795490" Z="-454.044994"/>
+                                    <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                </Transform>
+                                <DefaultTransform>
+                                    <Position X="0.000000" Y="-23.795490" Z="-454.044994"/>
+                                    <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                </DefaultTransform>
+                                <DegreesOfFreedom>
+                                    <RotationX>
+                                        <Constraint LowerBound="-2.617994" UpperBound="2.617994"/>
+                                    </RotationX>
+                                    <RotationY>
+                                        <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                    </RotationY>
+                                    <RotationZ>
+                                        <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                    </RotationZ>
+                                </DegreesOfFreedom>
+                                <Endpoint/>
+                                <Markers>
+                                    <Marker Name="RHeelBack">
+                                        <Position X="-3.269503" Y="-77.773569" Z="-17.440054"/>
+                                        <Weight>1.000000</Weight>
+                                    </Marker>
+                                    <Marker Name="RForefootIn">
+                                        <Position X="-59.998971" Y="130.399077" Z="-38.030319"/>
+                                        <Weight>1.000000</Weight>
+                                    </Marker>
+                                    <Marker Name="RForefootOut">
+                                        <Position X="53.459965" Y="128.822274" Z="-48.856355"/>
+                                        <Weight>1.000000</Weight>
+                                    </Marker>
+                                </Markers>
+                                <RigidBodies/>
+                                <Segment Name="RightToeBase" ID="66">
+                                    <Transform>
+                                        <Position X="0.000000" Y="114.287772" Z="-64.973875"/>
+                                        <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                    </Transform>
+                                    <DefaultTransform>
+                                        <Position X="0.000000" Y="114.287772" Z="-64.973875"/>
+                                        <Rotation X="0.000000" Y="0.000000" Z="0.000000" W="1.000000"/>
+                                    </DefaultTransform>
+                                    <DegreesOfFreedom>
+                                        <RotationX>
+                                            <Constraint LowerBound="-3.141593" UpperBound="3.141593"/>
+                                        </RotationX>
+                                        <RotationY>
+                                            <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                        </RotationY>
+                                        <RotationZ>
+                                            <Constraint LowerBound="-1.570796" UpperBound="1.570796"/>
+                                        </RotationZ>
+                                    </DegreesOfFreedom>
+                                    <Endpoint X="0.000000" Y="100.856763" Z="0.000000"/>
+                                    <Markers>
+                                        <Marker Name="RForefootIn">
+                                            <Position X="-59.998971" Y="16.111305" Z="26.943556"/>
+                                            <Weight>1.000000</Weight>
+                                        </Marker>
+                                        <Marker Name="RToeTip">
+                                            <Position X="-15.475321" Y="95.091678" Z="29.835780"/>
+                                            <Weight>1.000000</Weight>
+                                        </Marker>
+                                        <Marker Name="RForefootOut">
+                                            <Position X="53.459965" Y="14.534501" Z="16.117520"/>
+                                            <Weight>1.000000</Weight>
+                                        </Marker>
+                                    </Markers>
+                                    <RigidBodies/>
+                                </Segment>
+                            </Segment>
+                        </Segment>
+                    </Segment>
+                </Segment>
+            </Segments>
+        </Skeleton>
+    </Skeletons>
+</QTM_Parameters_Ver_1.25>

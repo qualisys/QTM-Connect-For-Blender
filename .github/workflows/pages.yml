@@ -1,0 +1,56 @@
+name: Pages
+
+# Publishes docs/ and a Blender extension repository (extensions/index.json + the released zips)
+# to GitHub Pages. Skipped while the repository is private: a Pages site of a private repository
+# can still be public, depending on the plan.
+on:
+  push:
+    branches: [main]
+    paths: ["docs/**", ".github/workflows/pages.yml"]
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Blender
+        run: bash .github/workflows/setup-blender.sh 5.3.0
+      - name: Assemble the site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p site/extensions
+          cp -r docs/. site/
+          for tag in $(gh release list --exclude-drafts --limit 100 --json tagName --jq '.[].tagName'); do
+            gh release download "$tag" --pattern 'qtm_connect_for_blender-*.zip' --dir site/extensions --clobber || true
+          done
+          if ls site/extensions/*.zip >/dev/null 2>&1; then
+            blender --factory-startup --command extension server-generate --repo-dir=site/extensions --html
+          fi
+          ls -R site | head -50
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+  deploy:
+    needs: build
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

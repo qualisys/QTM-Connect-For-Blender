@@ -1,0 +1,33 @@
+name: Release
+
+# Push a tag v<version> (the version in blender_manifest.toml). Creates a DRAFT release with the
+# extension zip and the QAvatar FBX; review it on GitHub and publish it by hand.
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tag matches the manifest version
+        run: |
+          manifest=$(sed -n 's/^version = "\(.*\)"/\1/p' blender_manifest.toml)
+          test "v${manifest}" = "${GITHUB_REF_NAME}" || { echo "tag ${GITHUB_REF_NAME} but manifest says ${manifest}"; exit 1; }
+      - name: Install Blender
+        run: bash .github/workflows/setup-blender.sh 5.3.0
+      - name: Build the extension zip
+        run: mkdir -p dist && blender --factory-startup --command extension build --output-dir dist
+      - name: QAvatar license next to the FBX
+        run: cp assets/QAvatar/LICENSE dist/QAvatar-LICENSE.txt
+      - name: Create the draft release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: >-
+          gh release create "$GITHUB_REF_NAME" dist/*.zip assets/QAvatar/QAvatar.fbx dist/QAvatar-LICENSE.txt
+          --draft --title "QTM Connect for Blender $GITHUB_REF_NAME"
+          --notes "See CHANGELOG.md. Install the zip with Edit > Preferences > Get Extensions > Install from Disk. QAvatar.fbx is optional and has its own license (QAvatar-LICENSE.txt): free to use, not to be shared onwards or sold."

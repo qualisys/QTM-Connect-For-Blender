@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QTM Connect for Blender</title>
+<meta name="description" content="Tutorial: stream Qualisys QTM skeletons and rigid bodies live into Blender with the QTM Connect for Blender extension, including the QAvatar character.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  /* Plan: a lab notebook for a mocap tool. Ink on cool paper, one marker-orange accent (the colour
+     QTM draws solved segments in), numbered steps that carry the order, media wider than the prose. */
+  :root {
+    --paper: #f6f7f9;
+    --card: #ffffff;
+    --ink: #17202b;
+    --ink-soft: #4b5665;
+    --line: #d9dee6;
+    --accent: #e3701f;
+    --accent-ink: #9a4408;
+    --ok: #2f8f5b;
+    --warn: #b7791f;
+    --display: "Manrope", "Segoe UI", system-ui, sans-serif;
+    --body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+    --mono: "IBM Plex Mono", Consolas, "Courier New", monospace;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #0f141b; --card: #171e28; --ink: #e8ecf1; --ink-soft: #a7b1bf; --line: #2a3442;
+      --accent: #f28a3c; --accent-ink: #ffb27a; --ok: #5cc48a; --warn: #e0a640; color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #0f141b; --card: #171e28; --ink: #e8ecf1; --ink-soft: #a7b1bf; --line: #2a3442;
+    --accent: #f28a3c; --accent-ink: #ffb27a; --ok: #5cc48a; --warn: #e0a640; color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body {
+    margin: 0; background: var(--paper); color: var(--ink);
+    font-family: var(--body); font-size: 17px; line-height: 1.6;
+  }
+  a { color: var(--accent-ink); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  h1, h2, h3 { font-family: var(--display); text-wrap: balance; line-height: 1.15; margin: 0; }
+  h1 { font-size: clamp(2rem, 5vw, 3.4rem); font-weight: 800; letter-spacing: -0.02em; }
+  h2 { font-size: clamp(1.5rem, 3vw, 2rem); font-weight: 700; letter-spacing: -0.01em; }
+  h3 { font-size: 1.15rem; font-weight: 700; }
+  p, li { max-width: 68ch; }
+  code, kbd, pre { font-family: var(--mono); font-size: 0.92em; }
+  code { background: color-mix(in srgb, var(--ink) 7%, transparent); padding: 0.1em 0.35em; border-radius: 4px; }
+  kbd { border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 5px; padding: 0.05em 0.45em; background: var(--card); }
+  pre { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; overflow-x: auto; max-width: 100%; }
+  pre code { background: none; padding: 0; }
+
+  .wrap { width: min(1120px, 100% - 32px); margin: 0 auto; }
+  .prose { width: min(760px, 100%); }
+
+  header.hero { padding: 56px 0 24px; border-bottom: 1px solid var(--line); }
+  .eyebrow { font-family: var(--display); font-weight: 700; font-size: 0.85rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent-ink); }
+  .lede { font-size: 1.2rem; color: var(--ink-soft); margin: 18px 0 0; }
+  .hero-media { margin: 32px 0 0; }
+  .facts { display: flex; flex-wrap: wrap; gap: 10px 26px; margin: 22px 0 0; padding: 0; list-style: none; color: var(--ink-soft); font-size: 0.95rem; }
+  .facts li { max-width: none; }
+  .facts b { color: var(--ink); font-weight: 600; }
+
+  nav.toc { margin: 28px 0 0; }
+  nav.toc ol { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 6px 24px; margin: 10px 0 0; padding: 0 0 0 20px; }
+  nav.toc li { max-width: none; }
+
+  main { padding: 8px 0 80px; }
+  section { padding: 44px 0 8px; border-bottom: 1px solid var(--line); }
+  section:last-of-type { border-bottom: 0; }
+  .step { display: grid; grid-template-columns: 64px 1fr; gap: 18px; align-items: start; }
+  .num { font-family: var(--display); font-weight: 800; font-size: 2.2rem; line-height: 1; color: var(--accent); padding-top: 4px; }
+  .num small { display: block; font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-soft); font-weight: 700; margin-bottom: 4px; }
+
+  figure { margin: 26px 0; }
+  figure img, figure video { display: block; max-width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); background: var(--card); }
+  figcaption { color: var(--ink-soft); font-size: 0.92rem; margin: 10px 2px 0; max-width: 80ch; }
+  .media-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; align-items: start; }
+  .media-row figure { margin: 0; }
+  .panel-shot img { width: min(100%, 460px); }
+  .side-by-side { display: grid; grid-template-columns: minmax(0, 1fr) minmax(260px, 460px); gap: 24px; align-items: start; }
+  @media (max-width: 760px) { .side-by-side { grid-template-columns: 1fr; } .step { grid-template-columns: 48px 1fr; } .num { font-size: 1.8rem; } }
+
+  .callout { border-left: 4px solid var(--accent); background: var(--card); border-radius: 0 10px 10px 0; padding: 12px 16px; margin: 20px 0; max-width: 76ch; }
+  .callout.note { border-left-color: var(--ink-soft); }
+  .status { font-family: var(--mono); font-size: 0.9rem; }
+  .pill { display: inline-block; font-family: var(--display); font-weight: 700; font-size: 0.75rem; letter-spacing: 0.06em; text-transform: uppercase; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--line); color: var(--ink-soft); vertical-align: middle; }
+  .pill.ok { color: var(--ok); border-color: color-mix(in srgb, var(--ok) 50%, transparent); }
+  .pill.warn { color: var(--warn); border-color: color-mix(in srgb, var(--warn) 50%, transparent); }
+
+  table { border-collapse: collapse; width: 100%; max-width: 900px; font-size: 0.95rem; margin: 16px 0; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-family: var(--display); font-weight: 700; font-size: 0.85rem; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-soft); }
+  td code { white-space: nowrap; }
+  .table-scroll { overflow-x: auto; }
+
+  .segments { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 4px 14px; padding: 0; margin: 12px 0; list-style: none; font-family: var(--mono); font-size: 0.88rem; }
+  .segments li { max-width: none; }
+
+  figure.diagram svg { width: 100%; height: auto; max-width: 100%; display: block; color: var(--ink); }
+  .diagram-wrap { overflow-x: auto; }
+
+  details { border: 1px solid var(--line); border-radius: 10px; background: var(--card); padding: 10px 16px; margin: 12px 0; max-width: 80ch; }
+  summary { cursor: pointer; font-weight: 600; }
+  details p { margin: 10px 0 4px; }
+
+  footer { color: var(--ink-soft); font-size: 0.92rem; padding: 28px 0 48px; border-top: 1px solid var(--line); }
+  footer p { max-width: 90ch; }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="prose">
+      <div class="eyebrow">QTM Connect for Blender 0.2 · Blender extension · tutorial</div>
+      <h1>Stream QTM motion into Blender, live</h1>
+      <p class="lede">Connect Blender to a Qualisys Track Manager system and watch a rigged character follow the person in the capture volume, frame by frame. This guide takes you from an empty scene to two live avatars, including the Qualisys QAvatar, in about ten minutes.</p>
+      <ul class="facts">
+        <li><b>Tested with</b> QTM 2026.3, Blender 5.3</li>
+        <li><b>Needs</b> Blender 4.5 LTS or newer</li>
+        <li><b>Input</b> QTM skeletons and 6DOF bodies over the RT protocol</li>
+        <li><b>Output</b> armature poses and empties, 60 updates per second</li>
+      </ul>
+    </div>
+    <figure class="hero-media">
+      <video autoplay muted loop playsinline controls preload="auto" poster="media/hero_qavatar.jpg" width="1920" height="1080" aria-label="Two characters dancing in Blender, driven live by QTM">
+        <source src="media/qavatar.mp4" type="video/mp4">
+      </video>
+      <figcaption>Fifteen seconds of a QTM recording (two dancers, Eli and Jo) played back with real-time output. Eli drives the Qualisys QAvatar, Jo drives a MakeHuman character, both inside Blender with no keyframes involved. Rendered from the poses the extension produced.</figcaption>
+    </figure>
+    <nav class="toc" aria-label="On this page">
+      <div class="eyebrow">On this page</div>
+      <ol>
+        <li><a href="#how">How it fits together</a></li>
+        <li><a href="#qtm">1 · Get QTM streaming</a></li>
+        <li><a href="#install">2 · Install the extension</a></li>
+        <li><a href="#connect">3 · Connect</a></li>
+        <li><a href="#target">4 · Drive a character</a></li>
+        <li><a href="#qavatar">5 · Add the QAvatar</a></li>
+        <li><a href="#pinning">Pinning and scale</a></li>
+        <li><a href="#bodies">Rigid bodies and the QTM origin</a></li>
+        <li><a href="#rigs">Rig setup: reference pose and mapping</a></li>
+        <li><a href="#trouble">When something is off</a></li>
+        <li><a href="#limits">What it does not do</a></li>
+      </ol>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+<section id="how">
+  <div class="prose">
+    <h2>How it fits together</h2>
+    <p>QTM solves the skeleton and serves it on its real-time port. The extension keeps one TCP connection open from a background thread, parks the newest frame, and a Blender timer applies that frame to your armature on the main thread. Nothing is sampled "latest at all costs": every bone is written from one consistent frame.</p>
+  </div>
+  <figure class="diagram">
+    <div class="diagram-wrap">
+    <svg viewBox="0 0 960 230" role="img" aria-label="Data flow: QTM solves skeletons and serves them on TCP port 22223; the Blender extension receives frames on a thread, a timer applies the newest frame, and the retargeter writes bone matrices to the armature and positions to empties.">
+      <defs>
+        <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+          <path d="M 0 0 L 10 5 L 0 10 z" fill="currentColor"></path>
+        </marker>
+      </defs>
+      <!-- QTM -->
+      <rect x="12" y="40" width="230" height="130" rx="12" fill="none" stroke="currentColor" stroke-width="1.5"></rect>
+      <text x="28" y="66" font-family="Manrope, sans-serif" font-weight="700" font-size="15" fill="currentColor">Qualisys Track Manager</text>
+      <text x="28" y="92" font-size="12.5" fill="currentColor">cameras → markers → skeleton solver</text>
+      <text x="28" y="114" font-size="12.5" fill="currentColor">6DOF rigid bodies</text>
+      <text x="28" y="146" font-family="IBM Plex Mono, monospace" font-size="12" fill="currentColor">RT server · TCP 22223</text>
+      <!-- arrow QTM -> Blender -->
+      <line x1="244" y1="105" x2="334" y2="105" stroke="currentColor" stroke-width="1.5" marker-end="url(#arrow)"></line>
+      <text x="289" y="92" text-anchor="middle" font-size="11.5" fill="currentColor">StreamFrames</text>
+      <text x="289" y="124" text-anchor="middle" font-size="11.5" fill="currentColor">~70 pkt/s</text>
+      <!-- Blender extension -->
+      <rect x="338" y="18" width="400" height="190" rx="12" fill="none" stroke="#e3701f" stroke-width="2"></rect>
+      <text x="354" y="44" font-family="Manrope, sans-serif" font-weight="700" font-size="15" fill="currentColor">Blender · QTM Connect for Blender</text>
+      <rect x="354" y="60" width="160" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.2"></rect>
+      <text x="434" y="83" text-anchor="middle" font-size="12.5" fill="currentColor">receiver thread</text>
+      <text x="434" y="101" text-anchor="middle" font-size="11" fill="currentColor">asyncio · qtm-rt SDK</text>
+      <line x1="514" y1="88" x2="566" y2="88" stroke="currentColor" stroke-width="1.5" marker-end="url(#arrow)"></line>
+      <text x="540" y="78" text-anchor="middle" font-size="10.5" fill="currentColor">newest</text>
+      <text x="540" y="104" text-anchor="middle" font-size="10.5" fill="currentColor">frame</text>
+      <rect x="568" y="60" width="152" height="56" rx="8" fill="none" stroke="currentColor" stroke-width="1.2"></rect>
+      <text x="644" y="83" text-anchor="middle" font-size="12.5" fill="currentColor">timer, main thread</text>
+      <text x="644" y="101" text-anchor="middle" font-size="11" fill="currentColor">60 Hz</text>
+      <line x1="644" y1="116" x2="644" y2="140" stroke="currentColor" stroke-width="1.5" marker-end="url(#arrow)"></line>
+      <rect x="354" y="142" width="366" height="50" rx="8" fill="none" stroke="currentColor" stroke-width="1.2"></rect>
+      <text x="537" y="163" text-anchor="middle" font-size="12.5" fill="currentColor">retarget: mapping · reference pose · facing · scale · pinning</text>
+      <text x="537" y="181" text-anchor="middle" font-size="11" fill="currentColor">segment rotation × offset → bone, hips position pinned</text>
+      <!-- arrow to scene -->
+      <line x1="740" y1="105" x2="822" y2="105" stroke="currentColor" stroke-width="1.5" marker-end="url(#arrow)"></line>
+      <text x="781" y="92" text-anchor="middle" font-size="11.5" fill="currentColor">matrix_basis</text>
+      <!-- scene -->
+      <rect x="826" y="40" width="122" height="130" rx="12" fill="none" stroke="currentColor" stroke-width="1.5"></rect>
+      <text x="887" y="66" text-anchor="middle" font-family="Manrope, sans-serif" font-weight="700" font-size="15" fill="currentColor">Your scene</text>
+      <text x="887" y="96" text-anchor="middle" font-size="12.5" fill="currentColor">armatures</text>
+      <text x="887" y="118" text-anchor="middle" font-size="12.5" fill="currentColor">empties</text>
+      <text x="887" y="146" text-anchor="middle" font-size="11" fill="currentColor">(QTM origin object)</text>
+    </svg>
+    </div>
+    <figcaption>One frame travels from the solver to the armature without ever being interpolated against an older one. Coordinates stay Z-up and right-handed; only millimetres become metres.</figcaption>
+  </figure>
+</section>
+
+<section id="qtm">
+  <div class="step">
+    <div class="num"><small>Step</small>1</div>
+    <div>
+      <h2>Get QTM streaming</h2>
+      <div class="prose">
+        <p>You need a QTM project with at least one solved skeleton (the Sports or Animation skeleton; 22 segments from <code>Hips</code> to <code>LeftToeBase</code>). For a live session, start a capture preview or a measurement. Without a subject in the lab, open a recorded measurement and play it with real-time output: <b>Play ▸ Play with Real-Time Output</b>. QTM then serves the file on the RT port exactly as it would serve live data, and loops it.</p>
+        <p>Nothing else needs configuring in QTM. The extension never takes control of QTM; it only reads.</p>
+      </div>
+    </div>
+  </div>
+  <figure>
+    <video autoplay muted loop playsinline controls preload="auto" poster="media/qtm_playback.jpg" width="1280" height="720" aria-label="QTM 3D view of the two dancers' solved skeletons moving over the floor grid">
+      <source src="media/qtm_playback.mp4" type="video/mp4">
+    </video>
+    <figcaption>QTM's own 3D view of <i>EliJoDance.qtm</i>, exported from QTM: the two dancers' solved skeletons and markers, the coordinate origin between them (X red, Y green, Z blue) and two of the cameras. The orange segments are what the extension receives: one position and one rotation per segment, in QTM's millimetre, Z-up frame.</figcaption>
+  </figure>
+  <div class="side-by-side">
+    <div class="prose">
+      <p>Check the status bar at the bottom right of QTM. <b>RT on file</b> (or <b>RT</b> for a live capture) means the server is up. The last number is how many packets per second QTM pushes to clients. On the test machine QTM capped this near 70 even for 150 Hz files, so a lower rate than the capture rate is normal and not an extension setting.</p>
+    </div>
+    <figure>
+      <img src="media/qtm_status.png" alt="QTM status bar: RT on file 150 Hz, GUI 21 Hz, RT 69 Hz" width="840" height="60" loading="lazy">
+      <figcaption>The two numbers that matter: the file (or camera) rate, and the RT client rate.</figcaption>
+    </figure>
+  </div>
+  <div class="callout note">
+    <p><b>Ports.</b> QTM's RT protocol lives on TCP 22222, but every SDK, this one included, talks to the little-endian data port <b>22223</b>. When QTM runs on another PC, allow that port through its firewall. A quick test from the Blender machine: <code>Test-NetConnection &lt;qtm-pc&gt; -Port 22223</code>.</p>
+  </div>
+</section>
+
+<section id="install">
+  <div class="step">
+    <div class="num"><small>Step</small>2</div>
+    <div>
+      <h2>Install the extension</h2>
+      <div class="prose">
+        <p>The extension ships as one zip, <code>qtm_connect_for_blender-0.2.1.zip</code>, attached to each <a href="https://github.com/qualisys/QTM-Connect-For-Blender/releases">release on GitHub</a>; download it and leave it zipped. In Blender open <b>Edit ▸ Preferences ▸ Get Extensions</b>, click the small arrow menu at the top right of that page and choose <b>Install from Disk…</b>, then pick the zip. Blender asks once to allow network access; that is the connection to QTM. The extension appears under <b>Add-ons</b> as <b>QTM Connect for Blender</b>, already enabled.</p>
+        <p>To build the zip yourself from a checkout of <a href="https://github.com/qualisys/QTM-Connect-For-Blender">the repository</a>, run this in its root folder:</p>
+      </div>
+<pre><code>mkdir dist
+blender --factory-startup --command extension build --output-dir dist</code></pre>
+    </div>
+  </div>
+  <figure>
+    <img src="media/prefs_extensions.png" alt="Blender Preferences, Get Extensions page, with QTM Connect for Blender listed under Installed" width="1260" height="245" loading="lazy">
+    <figcaption>After installing from disk the extension is listed as installed and enabled. Updating later is the same action with a newer zip; Blender replaces the files in place.</figcaption>
+  </figure>
+</section>
+
+<section id="connect">
+  <div class="step">
+    <div class="num"><small>Step</small>3</div>
+    <div>
+      <h2>Connect</h2>
+      <div class="prose">
+        <p>In the 3D viewport press <kbd>N</kbd> to open the sidebar and pick the <b>QTM</b> tab. Enter the QTM machine's address (keep <code>127.0.0.1</code> when QTM runs on the same PC) and press <b>Connect</b>. The magnifier button next to it searches the local network and lists every QTM it finds, so you rarely type an address.</p>
+      </div>
+    </div>
+  </div>
+  <div class="media-row">
+    <figure class="panel-shot">
+      <img src="media/panel_disconnected.png" alt="QTM Connect panel before connecting: host, port, Connect button, Skeleton and 6DOF toggles" loading="lazy">
+      <figcaption>Before connecting. <b>Skeleton</b> and <b>6DOF</b> choose what QTM is asked to stream.</figcaption>
+    </figure>
+    <figure class="panel-shot">
+      <img src="media/panel_connected.png" alt="QTM Connect panel while streaming: frames per second, QTM version, and the list of skeletons with their tracking state" loading="lazy">
+      <figcaption>Streaming. The panel shows the packet rate, the QTM version and protocol, and every skeleton QTM knows about, tracked or not.</figcaption>
+    </figure>
+  </div>
+  <div class="prose">
+    <p>The status line goes <span class="pill">Connecting</span> → <span class="pill">Waiting for frames</span> → <span class="pill ok">Streaming</span>. "Waiting" with a healthy connection means QTM is not sending yet: playback is stopped, or the measurement has no skeleton data. Start playback in QTM and the panel updates by itself.</p>
+    <p>If QTM loads another file, recalibrates a skeleton or restarts, the extension notices the changed definitions, re-reads them and rebinds. You do not need to disconnect.</p>
+  </div>
+</section>
+
+<section id="target">
+  <div class="step">
+    <div class="num"><small>Step</small>4</div>
+    <div>
+      <h2>Drive a character</h2>
+      <div class="prose">
+        <p>Under <b>Skeletons</b> press <b>+</b>, type the QTM skeleton's name (as listed above, for example <code>Jo</code>) and pick the armature it should drive. From the next frame on the armature follows the person. Each row shows its own status; this is the one you want to see:</p>
+        <p class="status">Jo: live, 22 bones, x1.10</p>
+        <p>22 bones mapped, and the character is scaled by 1.10 so that its hips sit at the subject's hip height. Add a second row for a second person. The same skeleton may drive several armatures at once.</p>
+      </div>
+    </div>
+  </div>
+  <div class="media-row">
+    <figure class="panel-shot">
+      <img src="media/panel_target_live.png" alt="QTM Connect panel with one target row: skeleton Jo, armature MH_F_S.rig, status live" loading="lazy">
+      <figcaption>One target, live. <b>Rebind</b> recomputes the offsets and the scale (edits in Rig setup do that by themselves); <b>Reset pose</b> returns every driven rig to its rest pose.</figcaption>
+    </figure>
+    <figure class="panel-shot">
+      <img src="media/panel_two_targets.png" alt="QTM Connect panel with two target rows, Jo and Eli, both live" loading="lazy">
+      <figcaption>Two people, two characters. Rows can be disabled with their checkbox without losing the assignment.</figcaption>
+    </figure>
+  </div>
+  <figure>
+    <video controls preload="metadata" playsinline poster="media/ui_walkthrough.jpg" width="1572" height="931" aria-label="Screen recording of Blender: pressing Connect, adding two skeleton targets, the characters start moving">
+      <source src="media/ui_walkthrough.mp4" type="video/mp4">
+    </video>
+    <figcaption>The whole of steps 3 and 4 as a screen recording: Connect, add Jo, add Eli. The viewport keeps interactive while the rigs are driven, so you can orbit, frame and set up lights as usual.</figcaption>
+  </figure>
+  <figure>
+    <video controls preload="metadata" playsinline poster="media/family.jpg" width="1920" height="1080" aria-label="Rendered video of two MakeHuman characters following the dancers">
+      <source src="media/family.mp4" type="video/mp4">
+    </video>
+    <figcaption>Jo and Eli on two MakeHuman characters of different builds. Only the hips are pinned to the streamed positions here; every other joint follows the character's own proportions, which keeps the mesh clean.</figcaption>
+  </figure>
+</section>
+
+<section id="qavatar">
+  <div class="step">
+    <div class="num"><small>Step</small>5</div>
+    <div>
+      <h2>Add the QAvatar</h2>
+      <div class="prose">
+        <p>The QAvatar is the character Qualisys ships with its game-engine and MotionBuilder integrations; its rig is the QTM skeleton with a <code>VF:</code> prefix on every bone. Download <code>QAvatar.fbx</code> from the <a href="https://github.com/qualisys/QTM-Connect-For-Blender/releases">release page</a>; it is a separate download so the extension itself stays small, and it has its own <a href="https://github.com/qualisys/QTM-Connect-For-Blender/blob/main/assets/QAvatar/LICENSE">license</a>: free to use and modify in your own projects, but not to be shared onwards or sold.</p>
+        <ol>
+          <li><b>File ▸ Import ▸ FBX</b>, pick <code>QAvatar.fbx</code>, keep the defaults. Textures are embedded in the file; Blender unpacks them.</li>
+          <li>Press <b>+</b> under Skeletons, type the skeleton name, pick the imported <code>Armature</code>.</li>
+        </ol>
+        <p>That is all. The imported armature is rotated 90° and scaled by 0.01 (FBX centimetres), faces −X instead of QTM's +Y and carries extra <code>Reference</code>, <code>ForeArmRoll</code> and end bones. None of it needs fixing: the extension measures the rig in world space, detects the <code>VF:</code> prefix from the hips bone, turns the character to face the way the subject faces, and ignores bones that have no segment.</p>
+        <p class="status">Eli: live, 22 bones, x0.90</p>
+      </div>
+    </div>
+  </div>
+  <figure>
+    <img src="media/hero_qavatar.jpg" alt="Rendered frame: the QAvatar in a black and red suit and a grey MakeHuman character mid-dance on a tiled floor" width="1920" height="1080" loading="lazy">
+    <figcaption>Eli on the QAvatar next to Jo on the MakeHuman character, same frame of the recording as the video at the top. The QAvatar was scaled to 0.90 of its modelled size to match Eli's hip height.</figcaption>
+  </figure>
+  <div class="callout">
+    <p><b>Mixing rigs with different prefixes</b> in one scene is fine. Leave <b>Bone prefix</b> blank (it reads <i>auto</i>) and each armature is matched on its own: <code>mixamorig:</code> for the MakeHuman family, <code>VF:</code> for the QAvatar, no prefix for a rig whose bones are simply <code>Hips</code>, <code>Spine</code>, … Type a prefix only if a rig has several candidates and the automatic choice picks the wrong one.</p>
+  </div>
+</section>
+
+<section id="pinning">
+  <h2>Pinning and scale</h2>
+  <div class="prose">
+    <p>The subject and the character never have the same proportions, so the extension has to choose what to keep exact. <b>Pin</b> decides which joints take the streamed <i>position</i>; every joint always takes the streamed <i>rotation</i>.</p>
+  </div>
+  <div class="media-row">
+    <figure>
+      <img src="media/pinning_hips.jpg" alt="Character with hips-only pinning" width="1920" height="1080" loading="lazy">
+      <figcaption><b>Hips only</b> (default). Clean mesh, correct joint angles, hands and feet drift a few centimetres from the real ones when the proportions differ.</figcaption>
+    </figure>
+    <figure>
+      <img src="media/pinning_extremities.jpg" alt="Character with hands, feet and head pinned" width="1920" height="1080" loading="lazy">
+      <figcaption><b>Extremities.</b> Hands, feet and head land exactly where the subject's are; forearms and shins stretch or shrink to bridge the difference. Good for interaction with real props.</figcaption>
+    </figure>
+    <figure>
+      <img src="media/pinning_all.jpg" alt="Character with every joint pinned" width="1920" height="1080" loading="lazy">
+      <figcaption><b>All joints.</b> Every joint on its segment: the most faithful skeleton, the least faithful mesh. Use it to check calibration or when the character is a stick figure.</figcaption>
+    </figure>
+  </div>
+  <div class="prose">
+    <p><b>Scale to subject</b> multiplies the whole character so that its hips stand at the subject's calibrated hip height (QTM's T-pose gives that number). The multiplier next to it lets you push the result, for example 1.2 for a slightly larger-than-life stage avatar. The number in each row's status is the resulting factor. Turn scaling off when the character must keep its modelled size, say a 7-year-old's avatar driven by an adult for a preview.</p>
+  </div>
+</section>
+
+<section id="bodies">
+  <h2>Rigid bodies and the QTM origin</h2>
+  <div class="prose">
+    <p>With <b>6DOF</b> enabled, every rigid body defined in QTM drives one object. If your scene has an object with the body's name (say <code>Camera</code> for a tracked camera rig), that object is moved; otherwise an empty of the chosen size is created in the <b>QTM Bodies</b> collection. Untracked bodies simply stop updating.</p>
+    <p><b>QTM origin</b> maps the capture volume into your scene. Leave it empty and QTM's origin is Blender's origin. Point it at any object and everything streamed is placed relative to that object, so you can rotate or move the whole capture volume into a set without touching QTM's calibration. The placement is picked up live.</p>
+  </div>
+</section>
+
+<section id="rigs">
+  <h2>Rig setup: any rig, any rest pose</h2>
+  <div class="prose">
+    <p>The extension does not need a rig that mirrors the QTM skeleton bone for bone, and it does not need a T-pose rest pose. Two things are set up per armature in the <b>Rig setup</b> panel and saved with the armature, so they travel with the rig into other files and serve every subject that drives it.</p>
+  </div>
+  <figure class="panel-shot">
+    <img src="media/panel_rig.png" alt="Rig setup panel: reference pose with Align limbs to the T-pose and Show / edit, and the Bone mapping box with a preset menu and Fill" loading="lazy">
+    <figcaption>Rig setup for the first target's armature (or the selected one). Both boxes are optional: with the defaults a rig named like the QTM segments works straight away, in an A-pose or a T-pose.</figcaption>
+  </figure>
+
+  <h3 id="reference">The reference pose</h3>
+  <div class="prose">
+    <p>Retargeting compares two poses that should be the same: QTM's calibration T-pose of the subject and the character standing in that T-pose. That second pose is the <b>reference pose</b>. It is not the rest pose the mesh was skinned in. Many characters are modelled in an A-pose, with the arms 45° down, and comparing that to a T-pose would replay a 45° error into every frame, arms sinking into the body.</p>
+    <p>So by default the extension builds the reference pose itself. It takes the rest pose and turns every arm and leg bone, joint by joint, until it points the way the subject's segment points in the calibration T-pose. Feet stay flat and turn only to the subject's toe direction. Spine and clavicles are left as modelled, since those joints sit at different anatomical points in every rig. Nothing is written to the rig: the mesh and its bind pose stay untouched.</p>
+  </div>
+  <div class="media-row">
+    <figure>
+      <img src="media/reference_rest.jpg" alt="MakeHuman character in its A-pose rest pose" width="1920" height="1080" loading="lazy">
+      <figcaption><b>Rest pose.</b> The MakeHuman characters are skinned in an A-pose: upper arms 48° down, forearms another 11°, legs 8° apart.</figcaption>
+    </figure>
+    <figure>
+      <img src="media/reference_aligned.jpg" alt="The same character in the automatic reference pose: arms horizontal, legs straight" width="1920" height="1080" loading="lazy">
+      <figcaption><b>Automatic reference pose</b> for Jo's calibration. Every limb bone lines up with Jo's T-pose segments to 0.01°; the status line reports the largest turn.</figcaption>
+    </figure>
+  </div>
+  <div class="side-by-side">
+    <div class="prose">
+      <p>When the automatic pose is not what you want, for example a stylised character whose shoulders should sit lower or whose hands should keep a relaxed angle, edit it:</p>
+      <ol>
+        <li><b>Show / edit</b> poses the armature in its current reference pose and switches to Pose Mode. Streaming to this armature pauses; the row says so.</li>
+        <li>Adjust bones as you would any pose. Only rotations count.</li>
+        <li><b>Store</b> saves the pose on the armature and streaming resumes with it. <b>Cancel</b> leaves everything as it was.</li>
+      </ol>
+      <p><b>Back to automatic</b> forgets a stored pose. Show / edit is also the quickest check of what the extension thinks the T-pose is.</p>
+    </div>
+    <figure>
+      <img src="media/reference_edit.jpg" alt="Blender in Pose Mode showing the character in its reference T-pose, with the row status saying streaming is paused" loading="lazy">
+      <figcaption>Show / edit on a live session: the character waits in its reference pose while the other one keeps dancing.</figcaption>
+    </figure>
+  </div>
+
+  <h3 id="mapping">Bone mapping</h3>
+  <div class="prose">
+    <p>Without a table, the driven bones are found by name: <i>prefix</i> + QTM segment name, case-insensitive, with the prefix read from the bone whose name ends in <code>Hips</code>. That covers MakeHuman (<code>mixamorig:</code>), Mixamo, the QAvatar (<code>VF:</code>) and any rig named after the segments.</p>
+    <p>For other naming schemes, pick a preset and press <b>Fill</b>. <b>Best match</b> tries the plain names and every preset and keeps whichever maps the most segments. The table then lists each QTM segment with its bone; change any row with the bone picker, or clear it to leave that segment undriven. The <b>Table</b> checkbox switches between the table and plain name matching.</p>
+  </div>
+  <div class="side-by-side">
+    <div class="prose">
+      <p>Bones that no segment drives (fingers, jaw, twist and end bones) are left alone and follow their parents. Segments without a bone are skipped; the status then reads, for instance, <code>19/22 segments mapped</code>, and the character still moves. The panel warns when a driven bone carries constraints, because a constraint overrides what the stream writes; drive a rig's deform bones, not its control rig.</p>
+    </div>
+    <figure class="panel-shot">
+      <img src="media/panel_mapping.png" alt="The mapping table: each QTM segment with a bone picker" loading="lazy">
+      <figcaption>A filled table. The tests rename a MakeHuman rig to Unreal names, fill it with Best match and check that it moves exactly like the original.</figcaption>
+    </figure>
+  </div>
+  <div class="table-scroll">
+  <table>
+    <thead><tr><th>Rig family</th><th>How it maps</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td>MakeHuman / MPFB "mixamo" rigs</td><td>names, prefix <code>mixamorig:</code></td><td><span class="pill ok">verified</span> A-pose rest, used throughout this guide</td></tr>
+      <tr><td>Qualisys QAvatar</td><td>names, prefix <code>VF:</code></td><td><span class="pill ok">verified</span> imported straight from the FBX</td></tr>
+      <tr><td>Mixamo characters</td><td>names, <code>mixamorig:</code> or <code>mixamorig1:</code></td><td><span class="pill ok">same scheme</span></td></tr>
+      <tr><td>Unreal Mannequin (UE4), Manny / Quinn (UE5)</td><td>preset (<code>pelvis</code>, <code>spine_01</code>, <code>upperarm_l</code> …)</td><td><span class="pill warn">names only</span> checked on a renamed rig, not on Epic's files</td></tr>
+      <tr><td>Character Creator 3/4</td><td>preset (<code>CC_Base_Hip</code>, <code>CC_Base_L_Upperarm</code> …)</td><td><span class="pill warn">names only</span></td></tr>
+      <tr><td>Rigify</td><td>preset (<code>DEF-spine</code>, <code>DEF-upper_arm.L</code> …)</td><td><span class="pill warn">names only</span> a generated Rigify rig drives its DEF bones by constraints; use an export or game rig without them</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="prose">
+    <p>These are the 22 segment names QTM's Sports and Animation skeletons use. With a skeleton that has more, the table lists whatever QTM streams.</p>
+  </div>
+  <ul class="segments" aria-label="QTM skeleton segment names">
+    <li>Hips</li><li>Spine</li><li>Spine1</li><li>Spine2</li><li>Neck</li><li>Head</li>
+    <li>LeftShoulder</li><li>LeftArm</li><li>LeftForeArm</li><li>LeftHand</li>
+    <li>RightShoulder</li><li>RightArm</li><li>RightForeArm</li><li>RightHand</li>
+    <li>LeftUpLeg</li><li>LeftLeg</li><li>LeftFoot</li><li>LeftToeBase</li>
+    <li>RightUpLeg</li><li>RightLeg</li><li>RightFoot</li><li>RightToeBase</li>
+  </ul>
+</section>
+
+<section id="trouble">
+  <h2>When something is off</h2>
+  <details open>
+    <summary>"No answer from 127.0.0.1:22223"</summary>
+    <p>QTM is not running, real-time output is not on, or the port is wrong. The RT base port 22222 does not work here on purpose; the SDK's data port is 22223. Across machines, check the firewall on the QTM PC.</p>
+  </details>
+  <details>
+    <summary>Streaming, but the row says "not tracked"</summary>
+    <p>QTM has the skeleton but is not solving it right now: the person is outside the volume, the file is paused, or the skeleton is not calibrated for this subject. QTM sends an empty skeleton in that case and the extension leaves the pose as it was.</p>
+  </details>
+  <details>
+    <summary>"no bone for the root segment (tried 'Hips', …)"</summary>
+    <p>The armature's bones are not named after the segments. Open <b>Rig setup</b>, pick a preset (or Best match) and press <b>Fill</b>, then fix any row by hand.</p>
+  </details>
+  <details>
+    <summary>The character faces the wrong way, or arms and legs sit off</summary>
+    <p>Press <b>Show / edit</b> in Rig setup to see the reference pose the extension uses. Facing comes from the rig's shoulders and hips; if a rig is not symmetric, dial <b>Facing yaw offset</b> under Advanced. If a limb turned more than 100° to reach the T-pose, the status warns: usually a left/right mix-up in the mapping. Fix the pose by hand and <b>Store</b> it if the automatic one is wrong.</p>
+  </details>
+  <details>
+    <summary>The character folds over at the hips, or its trunk lies flat while the legs look right</summary>
+    <p>The skeleton's calibration T-pose is not a person standing upright in QTM's Z-up frame, so every frame carries the difference. The extension checks that pose before binding: a definition authored Y-up is levelled, and a factory zero pose falls back to QTM's fitted pose. The row status and Rig setup name the pose used. If the status warns that the calibration pose is no standing T-pose, have the subject stand in a T-pose and press the <b>Capture T-pose</b> button (the figure icon) next to the skeleton in the Skeletons panel. The captured pose is kept in the scene; the <b>×</b> next to it goes back to the definition.</p>
+  </details>
+  <details>
+    <summary>The character jumps to another pose when the frame changes or on playback</summary>
+    <p>The armature has an action assigned (Mixamo downloads with an animation bring one), and Blender re-applies it on every frame change, over the streamed pose. Rig setup shows it at the top; <b>Clear action</b> unassigns it and keeps the action in the file.</p>
+  </details>
+  <details>
+    <summary>Only ~70 frames per second although QTM runs at 150 Hz</summary>
+    <p>That rate is set by QTM's RT server, not by Blender; the same figure appears in QTM's status bar as <i>RT nn Hz</i>. The viewport applies whatever arrives, at most 60 times per second (Advanced ▸ Apply rate).</p>
+  </details>
+  <details>
+    <summary>Hands sink into the body, or hands and feet are a few centimetres off</summary>
+    <p>Joint angles are copied exactly, but the character's body is not the subject's: a hand resting on a slim subject's back ends up inside a broader character. Switch <b>Pin</b> to Extremities, or pick a character closer to the subject's build. The extension does not resolve contacts or collisions.</p>
+  </details>
+</section>
+
+<section id="limits">
+  <h2>What it does not do</h2>
+  <div class="prose">
+    <ul>
+      <li>It does not record. Poses are written live and not keyframed. The script that produced the videos on this page, <code>tools/media/record_and_render.py</code>, shows how to bake a stream into keyframes with a few lines of Python.</li>
+      <li>No smoothing or prediction. What QTM sends is what you see, one frame of latency behind the network.</li>
+      <li>No fingers, no face: the Sports and Animation skeletons do not carry them.</li>
+      <li>It reads only. Starting captures, loading files or calibrating stays in QTM.</li>
+      <li>Verified live on Blender 5.3 with QTM 2026.3; the automated tests also run on Blender 4.5 LTS. The 6DOF rotation convention was checked against the Qualisys C# SDK, not against a live body yet.</li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>QTM Connect for Blender 0.2.1 is MIT licensed, © 2026 Qualisys AB, and bundles the Qualisys SDK for Python (<code>qtm-rt</code> 3.1.0, MIT). Source, tests and releases: <a href="https://github.com/qualisys/QTM-Connect-For-Blender">github.com/qualisys/QTM-Connect-For-Blender</a>. The QTM clip and status bar come from QTM itself. Every other image and clip on this page was produced from the extension's own output on 13 November 2026: the panel screenshots by a scripted Blender session, the character videos by streaming the recording through the extension and rendering the resulting poses with EEVEE. The QAvatar character is © Qualisys AB, has its own license and is not part of the extension.</p>
+  </div>
+</footer>
+</body>
+</html>

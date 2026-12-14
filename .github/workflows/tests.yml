@@ -1,0 +1,43 @@
+name: Tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    name: Blender ${{ matrix.blender }}
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        blender: ["4.5.16", "5.2.4"]   # oldest supported LTS (blender_version_min) and newest LTS
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Blender
+        run: bash .github/workflows/setup-blender.sh ${{ matrix.blender }}
+      - run: blender --version
+      - name: Validate the manifest
+        run: blender --factory-startup --command extension validate .
+      - name: Retargeting math, A-pose MakeHuman rig
+        run: >-
+          blender --background --factory-startup --python-exit-code 1
+          --python tests/headless_test.py --
+          --import-fbx tests/fixtures/mh_apose_rig.fbx --params tests/fixtures/qtm_parameters_sten.xml --fixture-skeleton Jo
+      - name: Rig setup (reference pose, mapping table)
+        run: >-
+          blender --background --factory-startup --python-exit-code 1
+          --python tests/rig_test.py --
+          --import-fbx tests/fixtures/mh_apose_rig.fbx --params tests/fixtures/qtm_parameters_sten.xml --skeleton Jo
+      - name: QAvatar (FBX import, VF prefix, rotated and scaled armature)
+        run: >-
+          blender --background --factory-startup --python-exit-code 1
+          --python tests/headless_test.py --
+          --import-fbx assets/QAvatar/QAvatar.fbx --params tests/fixtures/qtm_parameters_sten.xml --expect-yaw 90
+      - name: Build the extension zip
+        run: mkdir -p dist && blender --factory-startup --command extension build --output-dir dist
+      - uses: actions/upload-artifact@v4
+        with:
+          name: extension-blender-${{ matrix.blender }}
+          path: dist/*.zip

@@ -1,0 +1,22 @@
+schema_version = "1.0.0"
+
+id = "qtm_connect_for_blender"
+version = "0.2.1"
+name = "QTM Connect for Blender"
+tagline = "Live Qualisys QTM mocap streaming for objects and armatures"
+maintainer = "Qualisys AB"
+type = "add-on"
+website = "https://github.com/qualisys/QTM-Connect-For-Blender"
+tags = ["Animation", "Rigging", "Pipeline"]
+blender_version_min = "4.5.0"
+license = ["SPDX:MIT"]
+copyright = ["2026 Qualisys AB", "2015-2026 Qualisys AB (vendor/qtm_rt)"]
+
+[permissions]
+network = "Connects to the Qualisys QTM real-time server"
+
+[build]
+paths_exclude_pattern = [
+  "__pycache__/", "*.pyc", "/.git/", "/.github/", "/.gitattributes", "/*.zip", "/dist/",
+  "/tests/", "/docs/", "/tools/", "/assets/",
+]
