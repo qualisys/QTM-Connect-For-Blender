@@ -6,6 +6,8 @@ Copyright (c) 2026 Qualisys AB. All rights reserved, except as granted below.
 skin weights, textures and materials, and any copy or modified version of it. The QAvatar is not
 covered by the MIT license of QTM Connect for Blender.
 
+By downloading, copying, modifying or using the QAvatar, you agree to the terms of this license.
+
 1. You may use it. Qualisys AB grants you, free of charge, a non-exclusive, non-transferable
    license to download, use and modify the QAvatar in your own projects, commercial or not, for
    example to preview, animate and render motion capture data. "You" includes the people in your
@@ -24,11 +26,14 @@ covered by the MIT license of QTM Connect for Blender.
    Anyone else who wants the QAvatar can download it from Qualisys:
    https://github.com/qualisys/QTM-Connect-For-Blender/releases
 
-4. This license ends automatically if you break its terms. You must then stop using the QAvatar
+4. Qualisys AB retains all ownership and intellectual property rights in the QAvatar. No ownership
+   rights are transferred under this license.
+
+5. This license ends automatically if you break its terms. You must then stop using the QAvatar
    and delete your copies.
 
-5. The QAvatar is provided "as is", without warranty of any kind. In no event shall Qualisys AB
+6. The QAvatar is provided "as is", without warranty of any kind. In no event shall Qualisys AB
    be liable for any claim, damages or other liability arising from its use.
 
-6. For any use not allowed here, such as including the QAvatar in a product that you distribute,
+7. For any use not allowed here, such as including the QAvatar in a product that you distribute,
    contact Qualisys AB: https://www.qualisys.com
