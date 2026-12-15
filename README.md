@@ -9,16 +9,30 @@ Stream Qualisys Track Manager (QTM) motion capture into Blender, live. A Blender
 - works with rigs in **A-pose or T-pose** and with **any bone naming**, through a per-armature
   reference pose and bone-mapping table.
 
-**Documentation and tutorial:** `docs/index.html` (published with GitHub Pages once the repository
-is public), with screenshots and videos of every step.
+**Documentation and tutorial:** <https://qualisys.github.io/QTM-Connect-For-Blender/>, with
+screenshots and videos of every step (source: `docs/index.html`).
 
 ## Install
 
-1. Download `qtm_connect_for_blender-<version>.zip` from the latest release (do not unzip it).
-2. In Blender: **Edit ▸ Preferences ▸ Get Extensions**, the small arrow menu at the top right,
-   **Install from Disk…**, pick the zip.
+**Recommended: add the Qualisys extension repository.** Blender then finds new versions for you.
+
+1. In Blender: **Edit ▸ Preferences ▸ Get Extensions ▸ Repositories ▸ + ▸ Add Remote Repository**, and
+   paste this address. Tick **Check for Updates on Startup** to be told about new versions.
+
+   ```
+   https://qualisys.github.io/QTM-Connect-For-Blender/extensions/index.json
+   ```
+
+2. Search for **QTM Connect** on the same page and press **Install**.
 3. Open the **QTM** tab in the 3D viewport sidebar (<kbd>N</kbd>), enter the QTM computer's address
    and press **Connect**.
+
+**Without internet access:** download `qtm_connect_for_blender-<version>.zip` from the
+[latest release](https://github.com/qualisys/QTM-Connect-For-Blender/releases/latest) (do not unzip it), then
+**Get Extensions**, the small arrow menu at the top right, **Install from Disk…**, and pick the zip.
+
+Use one way or the other. If you installed the zip before, uninstall it before you install from the
+repository: Blender treats them as two extensions, and they clash.
 
 The Qualisys QAvatar character is a separate download on the release page (see
 [`assets/QAvatar`](assets/QAvatar)); the extension works with any rig.

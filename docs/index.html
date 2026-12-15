@@ -246,7 +246,13 @@
     <div>
       <h2>Install the extension</h2>
       <div class="prose">
-        <p>The extension ships as one zip, <code>qtm_connect_for_blender-0.2.1.zip</code>, attached to each <a href="https://github.com/qualisys/QTM-Connect-For-Blender/releases">release on GitHub</a>; download it and leave it zipped. In Blender open <b>Edit ▸ Preferences ▸ Get Extensions</b>, click the small arrow menu at the top right of that page and choose <b>Install from Disk…</b>, then pick the zip. Blender asks once to allow network access; that is the connection to QTM. The extension appears under <b>Add-ons</b> as <b>QTM Connect for Blender</b>, already enabled.</p>
+        <p><b>Recommended: add the Qualisys extension repository</b>, so that Blender finds new versions for you. Open <b>Edit ▸ Preferences ▸ Get Extensions ▸ Repositories ▸ + ▸ Add Remote Repository</b> and paste this address:</p>
+      </div>
+<pre><code>https://qualisys.github.io/QTM-Connect-For-Blender/extensions/index.json</code></pre>
+      <div class="prose">
+        <p>Tick <b>Check for Updates on Startup</b> to be told about new versions. Then search for <b>QTM Connect</b> on the same page and press <b>Install</b>. If Blender is offline it asks you to allow online access first. The extension appears under <b>Add-ons</b> as <b>QTM Connect for Blender</b>, already enabled.</p>
+        <p><b>Without internet access, install the zip.</b> Download <code>qtm_connect_for_blender-0.2.1.zip</code> from the <a href="https://github.com/qualisys/QTM-Connect-For-Blender/releases/latest">latest release on GitHub</a> and leave it zipped. On the <b>Get Extensions</b> page, click the small arrow menu at the top right, choose <b>Install from Disk…</b> and pick the zip.</p>
+        <p>Use one way or the other. If you installed the zip before, uninstall it before you install from the repository: Blender treats them as two extensions, and they clash.</p>
         <p>To build the zip yourself from a checkout of <a href="https://github.com/qualisys/QTM-Connect-For-Blender">the repository</a>, run this in its root folder:</p>
       </div>
 <pre><code>mkdir dist
@@ -255,7 +261,7 @@ blender --factory-startup --command extension build --output-dir dist</code></pr
   </div>
   <figure>
     <img src="media/prefs_extensions.png" alt="Blender Preferences, Get Extensions page, with QTM Connect for Blender listed under Installed" width="1260" height="245" loading="lazy">
-    <figcaption>After installing from disk the extension is listed as installed and enabled. Updating later is the same action with a newer zip; Blender replaces the files in place.</figcaption>
+    <figcaption>After installing, the extension is listed as installed and enabled. From the repository, a new version shows an <b>Update</b> button here. From a zip, updating is the same action with a newer zip; Blender replaces the files in place.</figcaption>
   </figure>
 </section>
 
